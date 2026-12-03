@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Waluya">
+  <rect width="32" height="32" fill="#0b0e10"/>
+  <path d="M6 9h3.2l2.4 10.2L14.4 9h3.2l2.8 10.2L22.8 9H26l-4 14h-3.4l-2.6-9.4L13.4 23H10L6 9Z" fill="#f7f7f5"/>
+  <rect x="6" y="25" width="20" height="2" fill="#02c0fe"/>
+</svg>

@@ -1,0 +1,238 @@
+.wrap {
+  width: 100%;
+  max-width: var(--measure-wide);
+  margin-inline: auto;
+  padding-inline: var(--space-5);
+}
+
+.prose {
+  max-width: var(--measure-prose);
+}
+
+.prose > * + * {
+  margin-block-start: var(--space-4);
+}
+
+.prose h2 {
+  margin-block-start: var(--space-7);
+}
+
+.prose h3 {
+  margin-block-start: var(--space-5);
+}
+
+.prose ul,
+.prose ol {
+  padding-inline-start: var(--space-5);
+}
+
+.prose li + li {
+  margin-block-start: var(--space-2);
+}
+
+.site-head {
+  border-block-end: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.site-head .wrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  min-height: 4.5rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 640;
+  letter-spacing: -0.02em;
+}
+
+.brand img {
+  width: 44px;
+  height: 44px;
+}
+
+.brand span {
+  display: block;
+  font-size: var(--step--1);
+  font-weight: 500;
+  color: var(--muted);
+  letter-spacing: 0;
+}
+
+.site-nav {
+  margin-inline-start: auto;
+}
+
+.nav-toggle {
+  display: none;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.nav-toggle[aria-expanded='true'] {
+  border-color: var(--accent);
+}
+
+.nav-list {
+  display: flex;
+  gap: var(--space-5);
+  list-style: none;
+  padding: 0;
+}
+
+.nav-list a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding-inline: var(--space-1);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: var(--step--1);
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+}
+
+.nav-list a[aria-current='page'] {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+}
+
+.site-foot {
+  margin-block-start: var(--space-8);
+  border-block-start: 1px solid var(--line);
+  padding-block: var(--space-6) var(--space-7);
+  font-size: var(--step--1);
+  color: var(--muted);
+}
+
+.foot-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4) var(--space-5);
+}
+
+.foot-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.foot-brand img {
+  width: 28px;
+  height: 28px;
+}
+
+.foot-managed {
+  padding-inline: var(--space-4);
+  border-inline: 1px solid var(--line);
+}
+
+.foot-links {
+  display: flex;
+  gap: var(--space-4);
+  list-style: none;
+  padding: 0;
+  margin-inline-start: auto;
+}
+
+.foot-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: var(--space-1);
+  color: var(--muted);
+}
+
+.foot-source {
+  margin-block-start: var(--space-5);
+  max-width: 60ch;
+}
+
+@media (max-width: 56rem) {
+  .site-head .wrap {
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    padding-block: var(--space-3);
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    margin-inline-start: auto;
+  }
+
+  .theme-toggle {
+    order: 3;
+  }
+
+  .site-nav {
+    order: 4;
+    flex-basis: 100%;
+    margin-inline-start: 0;
+  }
+
+  .site-nav[data-open='false'] .nav-list {
+    display: none;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 0;
+    border-block-start: 1px solid var(--line);
+  }
+
+  .nav-list a {
+    min-height: 48px;
+    border-block-end: 1px solid var(--line);
+  }
+
+  .foot-managed {
+    border-inline: 0;
+    padding-inline: 0;
+  }
+
+  .foot-links {
+    margin-inline-start: 0;
+    flex-basis: 100%;
+  }
+}
+
+@media (min-width: 56.0625rem) {
+  .site-nav[data-open] .nav-list {
+    display: flex;
+  }
+}

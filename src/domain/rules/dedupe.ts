@@ -1,0 +1,103 @@
+import type { Candidate } from '../entities/candidate.ts';
+import { canonicalFamily, familyKey } from './normalize-family.ts';
+
+export type TriageStatus = 'available' | 'partial' | 'none';
+
+export type DecryptorRecord = {
+  id: string;
+  family: string;
+  familyKey: string;
+  aliases: string[];
+  extensions: string[];
+  tool: string;
+  vendor: string;
+  url: string | null;
+  howtoUrl: string | null;
+  downloadUrl: string | null;
+  version: string | null;
+  releasedAt: string | null;
+  status: TriageStatus;
+  sources: string[];
+  sourceCount: number;
+  confidence: number;
+  verifiedAt: string;
+};
+
+const VENDOR_RANK: Record<string, number> = {
+  emsisoft: 30,
+  avast: 25,
+  kaspersky: 25,
+  'trend micro': 25,
+  bitdefender: 25,
+  'bleeping computer': 10,
+};
+
+export function statusFor(candidate: Candidate): TriageStatus {
+  if (!candidate.url) return 'none';
+  if (candidate.downloadUrl || candidate.vendor.toLowerCase() !== 'unknown') return 'available';
+  return 'partial';
+}
+
+export function confidenceFor(sources: string[], hasDownload: boolean): number {
+  const base = 40 + sources.length * 20;
+  return Math.min(100, base + (hasDownload ? 10 : 0));
+}
+
+export function dedupeAndRank(candidates: Candidate[], verifiedAt: string): DecryptorRecord[] {
+  const byKey = new Map<string, DecryptorRecord>();
+
+  for (const candidate of candidates) {
+    const key = familyKey(candidate.family);
+    const id = `${key}--${slugOf(candidate.vendor)}`;
+    const existing = byKey.get(id);
+
+    if (existing) {
+      if (!existing.sources.includes(candidate.sourceId)) existing.sources.push(candidate.sourceId);
+      existing.sourceCount = existing.sources.length;
+      existing.confidence = confidenceFor(existing.sources, Boolean(existing.downloadUrl));
+      if (!existing.downloadUrl && candidate.downloadUrl) existing.downloadUrl = candidate.downloadUrl;
+      if (!existing.howtoUrl && candidate.howtoUrl) existing.howtoUrl = candidate.howtoUrl;
+      if (!existing.version && candidate.version) existing.version = candidate.version;
+      if (!existing.releasedAt && candidate.releasedAt) existing.releasedAt = candidate.releasedAt;
+      if (candidate.extensions.length && existing.extensions.length === 0) {
+        existing.extensions = candidate.extensions;
+      }
+      continue;
+    }
+
+    byKey.set(id, {
+      id,
+      family: canonicalFamily(candidate.family),
+      familyKey: key,
+      aliases: [],
+      extensions: candidate.extensions,
+      tool: candidate.tool,
+      vendor: candidate.vendor,
+      url: candidate.url,
+      howtoUrl: candidate.howtoUrl,
+      downloadUrl: candidate.downloadUrl,
+      version: candidate.version,
+      releasedAt: candidate.releasedAt,
+      status: statusFor(candidate),
+      sources: [candidate.sourceId],
+      sourceCount: 1,
+      confidence: confidenceFor([candidate.sourceId], Boolean(candidate.downloadUrl)),
+      verifiedAt,
+    });
+  }
+
+  return [...byKey.values()].sort((a, b) => {
+    const rankA = VENDOR_RANK[a.vendor.toLowerCase()] ?? 0;
+    const rankB = VENDOR_RANK[b.vendor.toLowerCase()] ?? 0;
+    if (rankB !== rankA) return rankB - rankA;
+    return a.family.localeCompare(b.family, 'id');
+  });
+}
+
+function slugOf(value: string): string {
+  return value
+    .normalize('NFKD')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}

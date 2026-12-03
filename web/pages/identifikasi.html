@@ -1,0 +1,66 @@
+<!-- title: Identifikasi ransomware dari file terenkripsi: Waluya -->
+<!-- description: Kenali keluarga ransomware dari ekstensi file dan isi catatan tebusan. File dibaca di browser, tidak diunggah. -->
+<section class="section">
+  <div class="wrap">
+    <h1>Kenali keluarganya dulu</h1>
+    <p class="lede">
+      Nama keluarga ransomware menentukan alat apa yang bisa dipakai. Dua petunjuk paling cepat:
+      ekstensi yang ditambahkan ke nama file, dan isi catatan tebusan.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="triage-box mt-0">
+      <label class="dropzone" data-dropzone for="berkas">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M14 3v5h5M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <strong>Pilih satu file terenkripsi atau catatan tebusan</strong>
+        <span>
+          File dibaca di browser ini dan tidak dikirim ke server mana pun. Yang dibaca hanya
+          nama file, 64 byte pertama, dan 4 KB pertama bila berkasnya catatan teks.
+        </span>
+        <input id="berkas" type="file" class="sr-only" data-file>
+      </label>
+
+      <div class="result-panel" hidden data-result>
+        <h3>Hasil pemeriksaan</h3>
+        <dl class="dl" data-result-body></dl>
+      </div>
+
+      <div class="callout mt-5" hidden data-no-match>
+        <p>
+          <strong>Tidak ada keluarga yang cocok dari petunjuk ini.</strong>
+          Buka catatan tebusan dengan editor teks dan cari nama keluarga, alamat surel, atau
+          alamat situs onion. Lalu cocokkan manual di direktori dekriptor.
+        </p>
+        <p><a href="/dekripsi.html">Buka direktori dekriptor</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap prose">
+    <h2>Kalau nama file tidak memberi petunjuk</h2>
+    <p>
+      Beberapa keluarga tidak mengubah nama file, hanya isinya. Dalam kasus itu, ekstensi akan
+      terlihat normal tetapi file gagal dibuka. Periksa 16 byte pertama: file terenkripsi biasanya
+      tidak lagi punya tanda tangan format aslinya, misalnya PDF yang seharusnya diawali
+      <code>%PDF</code>.
+    </p>
+    <p>
+      Catatan tebusan lebih dapat diandalkan. Nama berkasnya sendiri sering menjadi tanda pengenal,
+      misalnya <code>HOW_TO_DECRYPT.txt</code> atau <code>README_RESTORE.txt</code>. Buka dengan
+      editor teks biasa, jangan dengan pengolah kata yang menjalankan makro.
+    </p>
+    <h2>Yang sebaiknya tidak dilakukan</h2>
+    <ul>
+      <li>Jangan mengunggah file terenkripsi ke layanan yang tidak Anda kenal. Isinya bisa saja dokumen klien.</li>
+      <li>Jangan menjalankan alat dekripsi sebelum malware-nya dihapus. File akan terenkripsi ulang.</li>
+      <li>Jangan menulis apa pun ke disk yang sama sebelum membuat salinan bita demi bita.</li>
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,68 @@
+<!-- title: Sumber data: Waluya -->
+<!-- description: Sumber yang dipantau, jenis pengambilan data, lisensi, dan tanggal sinkronisasi terakhir. -->
+<section class="section">
+  <div class="wrap">
+    <h1>Sumber data</h1>
+    <p class="lede">
+      Halaman ini menjelaskan dari mana setiap entri berasal. Kalau Anda ingin memverifikasi
+      kredibilitas daftar ini, jawabannya ada di tabel di bawah, bukan di halaman sambutan.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="table-scroll">
+      <table>
+        <caption class="sr-only">Sumber data yang dipantau Waluya</caption>
+        <thead>
+          <tr>
+            <th scope="col">Sumber</th>
+            <th scope="col">Jenis</th>
+            <th scope="col">Frekuensi</th>
+            <th scope="col">Autentikasi</th>
+            <th scope="col">Entri</th>
+            <th scope="col">Terakhir sinkron</th>
+            <th scope="col">Status</th>
+          </tr>
+        </thead>
+        <tbody data-rows>{{SOURCES_ROWS}}</tbody>
+      </table>
+    </div>
+
+    <div class="empty mt-4" hidden></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap prose">
+    <h2>Bagaimana pengambilan dilakukan</h2>
+    <p>
+      Setiap sumber punya pengambil sendiri. Pengambilan menghormati <code>robots.txt</code>,
+      memberi jeda antar permintaan, dan menyertakan kontak pada User-Agent. Sumber yang memblokir
+      pengambilan otomatis tidak dilewati dengan cara lain: entrinya dikurasi manual dan ditandai
+      demikian.
+    </p>
+    <p>
+      Hasil pengambilan disimpan mentah lebih dulu, lalu diparse. Kalau hasil parse kosong,
+      proses dianggap gagal, bukan berhasil dengan nol entri. Perbedaan itu mencegah daftar
+      kosong masuk tanpa ada yang tahu.
+    </p>
+
+    <h2>Batas akurasi</h2>
+    <p>
+      Entri yang kami tampilkan adalah rujukan, bukan jaminan. Alat dekripsi bekerja untuk versi
+      tertentu, dan versi berubah. Tanggal verifikasi menunjukkan kapan terakhir kami memastikan
+      entri itu masih mengarah ke halaman yang hidup. Selalu periksa halaman vendor sebelum
+      menjalankan apa pun.
+    </p>
+
+    <h2>Lisensi dan atribusi</h2>
+    <p>
+      Teks di situs ini ditulis sendiri. Nama keluarga ransomware, nama alat, dan nama vendor
+      adalah penanda faktual milik masing-masing pihak. Kami tidak menyalin teks, logo, atau
+      tata letak dari situs mana pun. Untuk daftar lengkap sumber beserta lisensinya, lihat
+      tabel di atas dan berkas <code>docs/SUMBER-DATA.md</code> di repositori.
+    </p>
+  </div>
+</section>

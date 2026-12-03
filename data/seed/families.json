@@ -1,0 +1,1218 @@
+{
+  "updated": "2026-12-03",
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "777",
+      "name": "777",
+      "slug": "777",
+      "toolCount": 2
+    },
+    {
+      "id": "aes-ni",
+      "name": "AES_NI",
+      "slug": "aes-ni",
+      "toolCount": 2
+    },
+    {
+      "id": "agent-iih",
+      "name": "Agent.iih",
+      "slug": "agent-iih",
+      "toolCount": 1
+    },
+    {
+      "id": "akira",
+      "name": "Akira",
+      "slug": "akira",
+      "toolCount": 1
+    },
+    {
+      "id": "al-namrood",
+      "name": "Al-Namrood",
+      "slug": "al-namrood",
+      "toolCount": 1
+    },
+    {
+      "id": "alcatraz",
+      "name": "Alcatraz",
+      "slug": "alcatraz",
+      "toolCount": 1
+    },
+    {
+      "id": "alpha",
+      "name": "Alpha",
+      "slug": "alpha",
+      "toolCount": 1
+    },
+    {
+      "id": "amnesia",
+      "name": "Amnesia",
+      "slug": "amnesia",
+      "toolCount": 1
+    },
+    {
+      "id": "amnesia2",
+      "name": "Amnesia2",
+      "slug": "amnesia2",
+      "toolCount": 1
+    },
+    {
+      "id": "annabelle",
+      "name": "Annabelle",
+      "slug": "annabelle",
+      "toolCount": 2
+    },
+    {
+      "id": "apocalypse",
+      "name": "Apocalypse",
+      "slug": "apocalypse",
+      "toolCount": 1
+    },
+    {
+      "id": "apocalypsevm",
+      "name": "ApocalypseVM",
+      "slug": "apocalypsevm",
+      "toolCount": 1
+    },
+    {
+      "id": "astralocker",
+      "name": "AstraLocker",
+      "slug": "astralocker",
+      "toolCount": 1
+    },
+    {
+      "id": "atomsilo",
+      "name": "AtomSilo",
+      "slug": "atomsilo",
+      "toolCount": 1
+    },
+    {
+      "id": "aura",
+      "name": "Aura",
+      "slug": "aura",
+      "toolCount": 1
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "slug": "aurora",
+      "toolCount": 2
+    },
+    {
+      "id": "autoit",
+      "name": "AutoIt",
+      "slug": "autoit",
+      "toolCount": 1
+    },
+    {
+      "id": "autolocky",
+      "name": "AutoLocky",
+      "slug": "autolocky",
+      "toolCount": 2
+    },
+    {
+      "id": "avaddon",
+      "name": "Avaddon",
+      "slug": "avaddon",
+      "toolCount": 2
+    },
+    {
+      "id": "avest",
+      "name": "Avest",
+      "slug": "avest",
+      "toolCount": 1
+    },
+    {
+      "id": "babuk",
+      "name": "Babuk",
+      "slug": "babuk",
+      "toolCount": 1
+    },
+    {
+      "id": "badblock",
+      "name": "BadBlock",
+      "slug": "badblock",
+      "toolCount": 2
+    },
+    {
+      "id": "barrax",
+      "name": "BarRax",
+      "slug": "barrax",
+      "toolCount": 1
+    },
+    {
+      "id": "bart",
+      "name": "Bart",
+      "slug": "bart",
+      "toolCount": 2
+    },
+    {
+      "id": "bianlian",
+      "name": "Bianlian",
+      "slug": "bianlian",
+      "toolCount": 1
+    },
+    {
+      "id": "bigbobross",
+      "name": "BigBobRoss",
+      "slug": "bigbobross",
+      "toolCount": 2
+    },
+    {
+      "id": "bitcryptor",
+      "name": "Bitcryptor",
+      "slug": "bitcryptor",
+      "toolCount": 1
+    },
+    {
+      "id": "blackbasta",
+      "name": "BlackBasta",
+      "slug": "blackbasta",
+      "toolCount": 1
+    },
+    {
+      "id": "btcware",
+      "name": "BTCWare",
+      "slug": "btcware",
+      "toolCount": 1
+    },
+    {
+      "id": "cerber",
+      "name": "CERBER V1",
+      "slug": "cerber",
+      "toolCount": 1
+    },
+    {
+      "id": "chaos",
+      "name": "Chaos",
+      "slug": "chaos",
+      "toolCount": 1
+    },
+    {
+      "id": "checkmail7",
+      "name": "CheckMail7",
+      "slug": "checkmail7",
+      "toolCount": 1
+    },
+    {
+      "id": "chernolocker",
+      "name": "Chernolocker",
+      "slug": "chernolocker",
+      "toolCount": 1
+    },
+    {
+      "id": "chimera",
+      "name": "Chimera",
+      "slug": "chimera",
+      "toolCount": 2
+    },
+    {
+      "id": "coinvault",
+      "name": "Coinvault",
+      "slug": "coinvault",
+      "toolCount": 1
+    },
+    {
+      "id": "cry128",
+      "name": "Cry128",
+      "slug": "cry128",
+      "toolCount": 1
+    },
+    {
+      "id": "cry9",
+      "name": "Cry9",
+      "slug": "cry9",
+      "toolCount": 1
+    },
+    {
+      "id": "cryakl",
+      "name": "Cryakl",
+      "slug": "cryakl",
+      "toolCount": 1
+    },
+    {
+      "id": "crybola",
+      "name": "Crybola",
+      "slug": "crybola",
+      "toolCount": 1
+    },
+    {
+      "id": "crycryptor",
+      "name": "CryCryptor",
+      "slug": "crycryptor",
+      "toolCount": 1
+    },
+    {
+      "id": "crypboss",
+      "name": "CrypBoss",
+      "slug": "crypboss",
+      "toolCount": 1
+    },
+    {
+      "id": "crypt32",
+      "name": "Crypt32",
+      "slug": "crypt32",
+      "toolCount": 1
+    },
+    {
+      "id": "crypt888",
+      "name": "Crypt888",
+      "slug": "crypt888",
+      "toolCount": 1
+    },
+    {
+      "id": "cryptinfinite",
+      "name": "CryptInfinite",
+      "slug": "cryptinfinite",
+      "toolCount": 1
+    },
+    {
+      "id": "cryptodefense",
+      "name": "CryptoDefense",
+      "slug": "cryptodefense",
+      "toolCount": 1
+    },
+    {
+      "id": "cryptokluchen",
+      "name": "Cryptokluchen",
+      "slug": "cryptokluchen",
+      "toolCount": 1
+    },
+    {
+      "id": "cryptomix",
+      "name": "CryptoMix",
+      "slug": "cryptomix",
+      "toolCount": 2
+    },
+    {
+      "id": "crypton",
+      "name": "CryptON",
+      "slug": "crypton",
+      "toolCount": 1
+    },
+    {
+      "id": "cryptopokemon",
+      "name": "CryptoPokemon",
+      "slug": "cryptopokemon",
+      "toolCount": 1
+    },
+    {
+      "id": "cryptxxx",
+      "name": "CryptXXX V1",
+      "slug": "cryptxxx",
+      "toolCount": 2
+    },
+    {
+      "id": "crysis",
+      "name": "CrySIS",
+      "slug": "crysis",
+      "toolCount": 2
+    },
+    {
+      "id": "cyborg",
+      "name": "Cyborg",
+      "slug": "cyborg",
+      "toolCount": 1
+    },
+    {
+      "id": "daivol",
+      "name": "Daivol",
+      "slug": "daivol",
+      "toolCount": 1
+    },
+    {
+      "id": "damage",
+      "name": "Damage",
+      "slug": "damage",
+      "toolCount": 1
+    },
+    {
+      "id": "darkside",
+      "name": "Darkside",
+      "slug": "darkside",
+      "toolCount": 1
+    },
+    {
+      "id": "deadbolt",
+      "name": "DeadBolt",
+      "slug": "deadbolt",
+      "toolCount": 1
+    },
+    {
+      "id": "democry",
+      "name": "Democry",
+      "slug": "democry",
+      "toolCount": 1
+    },
+    {
+      "id": "derialock",
+      "name": "Derialock",
+      "slug": "derialock",
+      "toolCount": 1
+    },
+    {
+      "id": "dharma",
+      "name": "Dharma",
+      "slug": "dharma",
+      "toolCount": 1
+    },
+    {
+      "id": "diavol",
+      "name": "Diavol",
+      "slug": "diavol",
+      "toolCount": 1
+    },
+    {
+      "id": "djvu",
+      "name": "djvu",
+      "slug": "djvu",
+      "toolCount": 1
+    },
+    {
+      "id": "dmalocker",
+      "name": "DMALocker",
+      "slug": "dmalocker",
+      "toolCount": 1
+    },
+    {
+      "id": "dmalocker2",
+      "name": "DMALocker2",
+      "slug": "dmalocker2",
+      "toolCount": 1
+    },
+    {
+      "id": "donex",
+      "name": "DoNex",
+      "slug": "donex",
+      "toolCount": 1
+    },
+    {
+      "id": "dragoncyber",
+      "name": "DragonCyber",
+      "slug": "dragoncyber",
+      "toolCount": 1
+    },
+    {
+      "id": "dxxd",
+      "name": "DXXD",
+      "slug": "dxxd",
+      "toolCount": 1
+    },
+    {
+      "id": "elvispresley",
+      "name": "ElvisPresley",
+      "slug": "elvispresley",
+      "toolCount": 1
+    },
+    {
+      "id": "encryptile",
+      "name": "EncrypTile",
+      "slug": "encryptile",
+      "toolCount": 1
+    },
+    {
+      "id": "everbe-1-0",
+      "name": "Everbe 1.0",
+      "slug": "everbe-1-0",
+      "toolCount": 1
+    },
+    {
+      "id": "fabiansomware",
+      "name": "Fabiansomware",
+      "slug": "fabiansomware",
+      "toolCount": 1
+    },
+    {
+      "id": "fenixlocker",
+      "name": "FenixLocker",
+      "slug": "fenixlocker",
+      "toolCount": 1
+    },
+    {
+      "id": "fileslocker-and",
+      "name": "FilesLocker v1 and v2",
+      "slug": "fileslocker-and",
+      "toolCount": 1
+    },
+    {
+      "id": "fonix",
+      "name": "FONIX",
+      "slug": "fonix",
+      "toolCount": 1
+    },
+    {
+      "id": "fortunecrypt",
+      "name": "FortuneCrypt",
+      "slug": "fortunecrypt",
+      "toolCount": 1
+    },
+    {
+      "id": "funksec",
+      "name": "FunkSec",
+      "slug": "funksec",
+      "toolCount": 1
+    },
+    {
+      "id": "fury",
+      "name": "Fury",
+      "slug": "fury",
+      "toolCount": 1
+    },
+    {
+      "id": "galacticryper",
+      "name": "GalactiCryper",
+      "slug": "galacticryper",
+      "toolCount": 1
+    },
+    {
+      "id": "galacticrypter",
+      "name": "GalactiCrypter",
+      "slug": "galacticrypter",
+      "toolCount": 1
+    },
+    {
+      "id": "gandcrab-and-up-to-versions",
+      "name": "GandCrab (V1, V4 and V5 up to V5.2 versions)",
+      "slug": "gandcrab-and-up-to-versions",
+      "toolCount": 1
+    },
+    {
+      "id": "getcrypt",
+      "name": "GetCrypt",
+      "slug": "getcrypt",
+      "toolCount": 1
+    },
+    {
+      "id": "globe",
+      "name": "Globe",
+      "slug": "globe",
+      "toolCount": 1
+    },
+    {
+      "id": "globe-purge",
+      "name": "Globe/Purge",
+      "slug": "globe-purge",
+      "toolCount": 1
+    },
+    {
+      "id": "globe2",
+      "name": "Globe2",
+      "slug": "globe2",
+      "toolCount": 1
+    },
+    {
+      "id": "globe3",
+      "name": "Globe3",
+      "slug": "globe3",
+      "toolCount": 1
+    },
+    {
+      "id": "globeimposter",
+      "name": "GlobeImposter",
+      "slug": "globeimposter",
+      "toolCount": 1
+    },
+    {
+      "id": "gogoogle",
+      "name": "GoGoogle",
+      "slug": "gogoogle",
+      "toolCount": 1
+    },
+    {
+      "id": "gomasom",
+      "name": "Gomasom",
+      "slug": "gomasom",
+      "toolCount": 1
+    },
+    {
+      "id": "hakbit",
+      "name": "Hakbit",
+      "slug": "hakbit",
+      "toolCount": 1
+    },
+    {
+      "id": "harasom",
+      "name": "Harasom",
+      "slug": "harasom",
+      "toolCount": 1
+    },
+    {
+      "id": "hermeticransom",
+      "name": "HermeticRansom",
+      "slug": "hermeticransom",
+      "toolCount": 1
+    },
+    {
+      "id": "hiddentear",
+      "name": "HiddenTear",
+      "slug": "hiddentear",
+      "toolCount": 2
+    },
+    {
+      "id": "hildacrypt",
+      "name": "HildaCrypt",
+      "slug": "hildacrypt",
+      "toolCount": 1
+    },
+    {
+      "id": "hive-to",
+      "name": "Hive (v1 to v4)",
+      "slug": "hive-to",
+      "toolCount": 1
+    },
+    {
+      "id": "hkcrypt",
+      "name": "HKCrypt",
+      "slug": "hkcrypt",
+      "toolCount": 1
+    },
+    {
+      "id": "homuwitch",
+      "name": "HomuWitch",
+      "slug": "homuwitch",
+      "toolCount": 1
+    },
+    {
+      "id": "hydracrypt",
+      "name": "HydraCrypt",
+      "slug": "hydracrypt",
+      "toolCount": 1
+    },
+    {
+      "id": "iams00rry",
+      "name": "Iams00rry",
+      "slug": "iams00rry",
+      "toolCount": 1
+    },
+    {
+      "id": "ims00rry",
+      "name": "Ims00rry",
+      "slug": "ims00rry",
+      "toolCount": 1
+    },
+    {
+      "id": "insanecrypt",
+      "name": "InsaneCrypt",
+      "slug": "insanecrypt",
+      "toolCount": 1
+    },
+    {
+      "id": "iwanttits",
+      "name": "Iwanttits",
+      "slug": "iwanttits",
+      "toolCount": 1
+    },
+    {
+      "id": "jaff",
+      "name": "Jaff",
+      "slug": "jaff",
+      "toolCount": 1
+    },
+    {
+      "id": "javalocker",
+      "name": "JavaLocker",
+      "slug": "javalocker",
+      "toolCount": 1
+    },
+    {
+      "id": "jett",
+      "name": "Jett",
+      "slug": "jett",
+      "toolCount": 1
+    },
+    {
+      "id": "jigsaw",
+      "name": "Jigsaw",
+      "slug": "jigsaw",
+      "toolCount": 4
+    },
+    {
+      "id": "jsworm-2-0",
+      "name": "JSWorm 2.0",
+      "slug": "jsworm-2-0",
+      "toolCount": 1
+    },
+    {
+      "id": "jsworm-4-0",
+      "name": "JSWorm 4.0",
+      "slug": "jsworm-4-0",
+      "toolCount": 1
+    },
+    {
+      "id": "judge",
+      "name": "Judge",
+      "slug": "judge",
+      "toolCount": 1
+    },
+    {
+      "id": "keybtc",
+      "name": "KeyBTC",
+      "slug": "keybtc",
+      "toolCount": 1
+    },
+    {
+      "id": "kokokrypt",
+      "name": "Kokokrypt",
+      "slug": "kokokrypt",
+      "toolCount": 1
+    },
+    {
+      "id": "lambdalocker",
+      "name": "LambdaLocker",
+      "slug": "lambdalocker",
+      "toolCount": 1
+    },
+    {
+      "id": "lamer",
+      "name": "Lamer",
+      "slug": "lamer",
+      "toolCount": 1
+    },
+    {
+      "id": "lechiffre",
+      "name": "LeChiffre",
+      "slug": "lechiffre",
+      "toolCount": 2
+    },
+    {
+      "id": "linux-encoder-1",
+      "name": "Linux.Encoder.1",
+      "slug": "linux-encoder-1",
+      "toolCount": 1
+    },
+    {
+      "id": "linux-encoder-3",
+      "name": "Linux.Encoder.3",
+      "slug": "linux-encoder-3",
+      "toolCount": 1
+    },
+    {
+      "id": "lockbit-3-0",
+      "name": "Lockbit 3.0",
+      "slug": "lockbit-3-0",
+      "toolCount": 1
+    },
+    {
+      "id": "lockergoga",
+      "name": "LockerGoga",
+      "slug": "lockergoga",
+      "toolCount": 1
+    },
+    {
+      "id": "lockfile",
+      "name": "LockFile",
+      "slug": "lockfile",
+      "toolCount": 1
+    },
+    {
+      "id": "loocipher",
+      "name": "Loocipher",
+      "slug": "loocipher",
+      "toolCount": 2
+    },
+    {
+      "id": "lorenz",
+      "name": "Lorenz",
+      "slug": "lorenz",
+      "toolCount": 1
+    },
+    {
+      "id": "lortok",
+      "name": "Lortok",
+      "slug": "lortok",
+      "toolCount": 1
+    },
+    {
+      "id": "macransom",
+      "name": "MacRansom",
+      "slug": "macransom",
+      "toolCount": 1
+    },
+    {
+      "id": "mafiaware666",
+      "name": "MafiaWare666",
+      "slug": "mafiaware666",
+      "toolCount": 1
+    },
+    {
+      "id": "magniber",
+      "name": "Magniber",
+      "slug": "magniber",
+      "toolCount": 1
+    },
+    {
+      "id": "mapo",
+      "name": "Mapo",
+      "slug": "mapo",
+      "toolCount": 1
+    },
+    {
+      "id": "marlboro",
+      "name": "Marlboro",
+      "slug": "marlboro",
+      "toolCount": 1
+    },
+    {
+      "id": "marsjoke-aka-polyglot",
+      "name": "Marsjoke aka Polyglot",
+      "slug": "marsjoke-aka-polyglot",
+      "toolCount": 1
+    },
+    {
+      "id": "maze-sekhmet-egregor",
+      "name": "Maze / Sekhmet / Egregor",
+      "slug": "maze-sekhmet-egregor",
+      "toolCount": 2
+    },
+    {
+      "id": "megacortex",
+      "name": "MegaCortex",
+      "slug": "megacortex",
+      "toolCount": 1
+    },
+    {
+      "id": "megalocker",
+      "name": "MegaLocker",
+      "slug": "megalocker",
+      "toolCount": 1
+    },
+    {
+      "id": "merry-x-mas",
+      "name": "Merry X-Mas",
+      "slug": "merry-x-mas",
+      "toolCount": 2
+    },
+    {
+      "id": "midnight-endpoint",
+      "name": "Midnight / Endpoint",
+      "slug": "midnight-endpoint",
+      "toolCount": 1
+    },
+    {
+      "id": "mira",
+      "name": "Mira",
+      "slug": "mira",
+      "toolCount": 1
+    },
+    {
+      "id": "mircop",
+      "name": "MirCop",
+      "slug": "mircop",
+      "toolCount": 1
+    },
+    {
+      "id": "mole",
+      "name": "Mole",
+      "slug": "mole",
+      "toolCount": 1
+    },
+    {
+      "id": "mrcr",
+      "name": "MRCR",
+      "slug": "mrcr",
+      "toolCount": 1
+    },
+    {
+      "id": "muhstik",
+      "name": "Muhstik",
+      "slug": "muhstik",
+      "toolCount": 1
+    },
+    {
+      "id": "nemty",
+      "name": "Nemty",
+      "slug": "nemty",
+      "toolCount": 1
+    },
+    {
+      "id": "nemucod",
+      "name": "Nemucod",
+      "slug": "nemucod",
+      "toolCount": 2
+    },
+    {
+      "id": "nemucodaes",
+      "name": "NemucodAES",
+      "slug": "nemucodaes",
+      "toolCount": 1
+    },
+    {
+      "id": "nmoreira",
+      "name": "Nmoreira",
+      "slug": "nmoreira",
+      "toolCount": 1
+    },
+    {
+      "id": "noobcrypt",
+      "name": "Noobcrypt",
+      "slug": "noobcrypt",
+      "toolCount": 1
+    },
+    {
+      "id": "noway",
+      "name": "NoWay",
+      "slug": "noway",
+      "toolCount": 1
+    },
+    {
+      "id": "onyx2",
+      "name": "Onyx2",
+      "slug": "onyx2",
+      "toolCount": 1
+    },
+    {
+      "id": "opentoyou",
+      "name": "OpenToYou",
+      "slug": "opentoyou",
+      "toolCount": 1
+    },
+    {
+      "id": "ouroboros",
+      "name": "Ouroboros",
+      "slug": "ouroboros",
+      "toolCount": 1
+    },
+    {
+      "id": "ozozalocker",
+      "name": "Ozozalocker",
+      "slug": "ozozalocker",
+      "toolCount": 1
+    },
+    {
+      "id": "paradise",
+      "name": "Paradise",
+      "slug": "paradise",
+      "toolCount": 1
+    },
+    {
+      "id": "pclock",
+      "name": "PClock",
+      "slug": "pclock",
+      "toolCount": 1
+    },
+    {
+      "id": "pewcrypt",
+      "name": "Pewcrypt",
+      "slug": "pewcrypt",
+      "toolCount": 1
+    },
+    {
+      "id": "philadelphia",
+      "name": "Philadelphia",
+      "slug": "philadelphia",
+      "toolCount": 1
+    },
+    {
+      "id": "phobos-8base",
+      "name": "Phobos / 8base",
+      "slug": "phobos-8base",
+      "toolCount": 1
+    },
+    {
+      "id": "planetary",
+      "name": "Planetary",
+      "slug": "planetary",
+      "toolCount": 1
+    },
+    {
+      "id": "pletor",
+      "name": "Pletor",
+      "slug": "pletor",
+      "toolCount": 1
+    },
+    {
+      "id": "plutocrypt",
+      "name": "Plutocrypt",
+      "slug": "plutocrypt",
+      "toolCount": 1
+    },
+    {
+      "id": "popcorn",
+      "name": "Popcorn",
+      "slug": "popcorn",
+      "toolCount": 1
+    },
+    {
+      "id": "professeur",
+      "name": "Professeur",
+      "slug": "professeur",
+      "toolCount": 1
+    },
+    {
+      "id": "prometheus",
+      "name": "Prometheus",
+      "slug": "prometheus",
+      "toolCount": 2
+    },
+    {
+      "id": "puma",
+      "name": "Puma",
+      "slug": "puma",
+      "toolCount": 1
+    },
+    {
+      "id": "pylocky",
+      "name": "Pylocky",
+      "slug": "pylocky",
+      "toolCount": 2
+    },
+    {
+      "id": "radamant",
+      "name": "Radamant",
+      "slug": "radamant",
+      "toolCount": 1
+    },
+    {
+      "id": "ragnar",
+      "name": "Ragnar",
+      "slug": "ragnar",
+      "toolCount": 1
+    },
+    {
+      "id": "ragnarok",
+      "name": "RAGNAROK",
+      "slug": "ragnarok",
+      "toolCount": 1
+    },
+    {
+      "id": "rakhni",
+      "name": "Rakhni",
+      "slug": "rakhni",
+      "toolCount": 1
+    },
+    {
+      "id": "ranhassan",
+      "name": "RanHassan",
+      "slug": "ranhassan",
+      "toolCount": 1
+    },
+    {
+      "id": "rannoh",
+      "name": "Rannoh",
+      "slug": "rannoh",
+      "toolCount": 1
+    },
+    {
+      "id": "ransomwared",
+      "name": "Ransomwared",
+      "slug": "ransomwared",
+      "toolCount": 1
+    },
+    {
+      "id": "redrum",
+      "name": "RedRum",
+      "slug": "redrum",
+      "toolCount": 1
+    },
+    {
+      "id": "revil-sodinokibi",
+      "name": "REvil/Sodinokibi",
+      "slug": "revil-sodinokibi",
+      "toolCount": 1
+    },
+    {
+      "id": "rhysida",
+      "name": "Rhysida",
+      "slug": "rhysida",
+      "toolCount": 1
+    },
+    {
+      "id": "rotor",
+      "name": "Rotor",
+      "slug": "rotor",
+      "toolCount": 1
+    },
+    {
+      "id": "shade",
+      "name": "Shade",
+      "slug": "shade",
+      "toolCount": 2
+    },
+    {
+      "id": "simplelocker",
+      "name": "SimpleLocker",
+      "slug": "simplelocker",
+      "toolCount": 1
+    },
+    {
+      "id": "simplocker",
+      "name": "Simplocker",
+      "slug": "simplocker",
+      "toolCount": 1
+    },
+    {
+      "id": "snslocker",
+      "name": "SNSLocker",
+      "slug": "snslocker",
+      "toolCount": 1
+    },
+    {
+      "id": "solidbit",
+      "name": "Solidbit",
+      "slug": "solidbit",
+      "toolCount": 1
+    },
+    {
+      "id": "spartcrypt",
+      "name": "SpartCrypt",
+      "slug": "spartcrypt",
+      "toolCount": 1
+    },
+    {
+      "id": "stampado",
+      "name": "Stampado",
+      "slug": "stampado",
+      "toolCount": 2
+    },
+    {
+      "id": "stop-djvu",
+      "name": "STOP Djvu",
+      "slug": "stop-djvu",
+      "toolCount": 1
+    },
+    {
+      "id": "stop-puma",
+      "name": "STOP Puma",
+      "slug": "stop-puma",
+      "toolCount": 1
+    },
+    {
+      "id": "synack",
+      "name": "SynAck",
+      "slug": "synack",
+      "toolCount": 1
+    },
+    {
+      "id": "syrk",
+      "name": "Syrk",
+      "slug": "syrk",
+      "toolCount": 1
+    },
+    {
+      "id": "targetcompany",
+      "name": "TargetCompany",
+      "slug": "targetcompany",
+      "toolCount": 1
+    },
+    {
+      "id": "tarrak",
+      "name": "Tarrak",
+      "slug": "tarrak",
+      "toolCount": 1
+    },
+    {
+      "id": "teamxrat-xpan",
+      "name": "Teamxrat/Xpan",
+      "slug": "teamxrat-xpan",
+      "toolCount": 1
+    },
+    {
+      "id": "teslacrypt",
+      "name": "TeslaCrypt V1",
+      "slug": "teslacrypt",
+      "toolCount": 4
+    },
+    {
+      "id": "thanatos",
+      "name": "Thanatos",
+      "slug": "thanatos",
+      "toolCount": 1
+    },
+    {
+      "id": "thunderx",
+      "name": "ThunderX",
+      "slug": "thunderx",
+      "toolCount": 1
+    },
+    {
+      "id": "trustezeb",
+      "name": "Trustezeb",
+      "slug": "trustezeb",
+      "toolCount": 1
+    },
+    {
+      "id": "turkstatic",
+      "name": "TurkStatic",
+      "slug": "turkstatic",
+      "toolCount": 1
+    },
+    {
+      "id": "turkstatik",
+      "name": "TurkStatik",
+      "slug": "turkstatik",
+      "toolCount": 1
+    },
+    {
+      "id": "vcryptor",
+      "name": "VCRYPTOR",
+      "slug": "vcryptor",
+      "toolCount": 1
+    },
+    {
+      "id": "wannacryfake",
+      "name": "WannaCryFake",
+      "slug": "wannacryfake",
+      "toolCount": 1
+    },
+    {
+      "id": "wildfire",
+      "name": "Wildfire",
+      "slug": "wildfire",
+      "toolCount": 2
+    },
+    {
+      "id": "xdata",
+      "name": "XData",
+      "slug": "xdata",
+      "toolCount": 1
+    },
+    {
+      "id": "xorbat",
+      "name": "XORBAT",
+      "slug": "xorbat",
+      "toolCount": 1
+    },
+    {
+      "id": "xorist",
+      "name": "XORIST",
+      "slug": "xorist",
+      "toolCount": 2
+    },
+    {
+      "id": "yashma",
+      "name": "Yashma",
+      "slug": "yashma",
+      "toolCount": 1
+    },
+    {
+      "id": "yatron",
+      "name": "Yatron",
+      "slug": "yatron",
+      "toolCount": 1
+    },
+    {
+      "id": "zerofucks",
+      "name": "ZeroFucks",
+      "slug": "zerofucks",
+      "toolCount": 1
+    },
+    {
+      "id": "ziggy",
+      "name": "Ziggy",
+      "slug": "ziggy",
+      "toolCount": 1
+    },
+    {
+      "id": "zorab",
+      "name": "Zorab",
+      "slug": "zorab",
+      "toolCount": 1
+    },
+    {
+      "id": "zq",
+      "name": "ZQ",
+      "slug": "zq",
+      "toolCount": 1
+    }
+  ]
+}

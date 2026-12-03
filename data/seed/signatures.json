@@ -1,0 +1,66 @@
+{
+  "updated": "2026-12-03",
+  "schemaVersion": 1,
+  "items": [
+    {
+      "familyId": "akira",
+      "type": "extension",
+      "value": ".akira"
+    },
+    {
+      "familyId": "akira",
+      "type": "note_name",
+      "value": "akira_readme.txt"
+    },
+    {
+      "familyId": "chaos",
+      "type": "extension",
+      "value": ".chaos"
+    },
+    {
+      "familyId": "rhysida",
+      "type": "extension",
+      "value": ".rhysida"
+    },
+    {
+      "familyId": "bianlian",
+      "type": "extension",
+      "value": ".bianlian"
+    },
+    {
+      "familyId": "teslacrypt",
+      "type": "extension",
+      "value": ".ecc"
+    },
+    {
+      "familyId": "teslacrypt",
+      "type": "note_name",
+      "value": "how to recover"
+    },
+    {
+      "familyId": "xorist",
+      "type": "note_name",
+      "value": "how to decrypt files.txt"
+    },
+    {
+      "familyId": "stop-djvu",
+      "type": "note_name",
+      "value": "_readme.txt"
+    },
+    {
+      "familyId": "amnesia",
+      "type": "note_name",
+      "value": "how to recover encrypted files.txt"
+    },
+    {
+      "familyId": "alcatraz",
+      "type": "extension",
+      "value": ".alcatraz"
+    },
+    {
+      "familyId": "cryptxxx",
+      "type": "extension",
+      "value": ".crypt"
+    }
+  ]
+}

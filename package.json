@@ -1,0 +1,30 @@
+{
+  "name": "waluya",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Repositori kunci dan alat dekripsi ransomware untuk korban di Indonesia",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node web/build.mjs",
+    "db:generate": "drizzle-kit generate",
+    "db:push": "drizzle-kit push",
+    "sync": "node --experimental-strip-types src/cli/sync.ts",
+    "export": "node --experimental-strip-types src/cli/export.ts",
+    "test": "node --test --experimental-strip-types \"tests/**/*.test.ts\"",
+    "check": "npm run build && npm run test"
+  },
+  "dependencies": {
+    "cheerio": "1.2.0",
+    "drizzle-orm": "0.45.4",
+    "postgres": "4.2.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "drizzle-kit": "0.31.11",
+    "typescript": "5.9.3"
+  }
+}
