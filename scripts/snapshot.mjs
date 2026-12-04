@@ -23,7 +23,7 @@ const TARGETS = [
   },
 ];
 
-const UA = 'WaluyaBot/0.1 (+https://github.com/anon-cyber-team/waluya)';
+const UA = 'PratikaraBot/0.1 (+https://github.com/anon-cyber-team/pratikara)';
 
 for (const target of TARGETS) {
   const res = await fetch(target.url, {

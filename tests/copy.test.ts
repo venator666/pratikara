@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, sep } from 'node:path';
 
 const PUBLIC = 'public';
 
@@ -43,9 +43,30 @@ function htmlFiles(dir) {
 
 const files = htmlFiles(PUBLIC);
 const pages = files.map((path) => ({ path, text: readFileSync(path, 'utf8') }));
+const routes = JSON.parse(readFileSync(join('web', 'routes.json'), 'utf8'));
+
+// Bahasa default dilayani dari akar, sisanya dari direktori berprefiks kode bahasa.
+// "public" sendiri bukan bagian dari path halaman, jadi dibuang dulu.
+function expectedLang(path) {
+  const parts = path.split(sep).slice(1);
+  const first = parts[0];
+  if (first.endsWith('.html')) return routes.default;
+  return routes.languages.includes(first) ? first : routes.default;
+}
+
+const pageFiles = files.filter((path) => path.endsWith(`index.html`));
 
 test('ada halaman HTML untuk diperiksa', () => {
   assert.ok(pages.length >= 10, `hanya ${pages.length} halaman di ${PUBLIC}`);
+});
+
+test('setiap bahasa punya set halaman yang lengkap', () => {
+  const expected = readdirSync(join('web', 'pages')).filter((f) => f !== '404.html').length;
+
+  for (const code of routes.languages) {
+    const forLang = pageFiles.filter((p) => expectedLang(p) === code);
+    assert.equal(forLang.length, expected, `${code}: ${forLang.length} halaman, diharapkan ${expected}`);
+  }
 });
 
 test('tidak ada em dash atau en dash di keluaran', () => {
@@ -77,7 +98,8 @@ test('tidak ada data contoh palsu', () => {
 
 test('setiap halaman punya lang, title, description, dan satu h1', () => {
   for (const page of pages) {
-    assert.match(page.text, /<html lang="id"/, `${page.path}: lang tidak ada`);
+    const lang = expectedLang(page.path);
+    assert.match(page.text, new RegExp(`<html lang="${lang}"`), `${page.path}: lang harus ${lang}`);
     assert.match(page.text, /<title>[^<]+<\/title>/, `${page.path}: title kosong`);
     assert.match(page.text, /<meta name="description" content="[^"]+"/, `${page.path}: description kosong`);
     const h1Count = (page.text.match(/<h1[\s>]/g) ?? []).length;
@@ -85,13 +107,62 @@ test('setiap halaman punya lang, title, description, dan satu h1', () => {
   }
 });
 
+test('setiap halaman menyebut hreflang untuk semua bahasa', () => {
+  for (const page of pages) {
+    for (const code of routes.languages) {
+      const re = new RegExp(`<link rel="alternate" hreflang="${code}" href="[^"]+"`);
+      assert.match(page.text, re, `${page.path}: hreflang ${code} hilang`);
+    }
+    assert.match(page.text, /hreflang="x-default"/, `${page.path}: x-default hilang`);
+  }
+});
+
+test('tidak ada tautan internal berakhiran .html', () => {
+  const offenders = [];
+  for (const page of pages) {
+    const hrefs = [...page.text.matchAll(/href="(\/[^\"]*)"/g)].map((m) => m[1]);
+    for (const href of hrefs) {
+      if (href.endsWith('.html')) offenders.push(`${page.path}: ${href}`);
+    }
+  }
+  assert.equal(offenders.length, 0, offenders.join('\n'));
+});
+
+test('tidak ada placeholder i18n yang bocor ke keluaran', () => {
+  const offenders = pages.filter((p) => /\{\{t:|MISSING/.test(p.text)).map((p) => p.path);
+  assert.equal(offenders.length, 0, offenders.join(', '));
+});
+
 test('tidak ada atribut style inline (diblokir CSP)', () => {
   const offenders = pages.filter((p) => /\sstyle="/.test(p.text)).map((p) => p.path);
   assert.equal(offenders.length, 0, offenders.join(', '));
 });
+test('footer menerjemahkan label, bukan hanya isi halaman', () => {
+  const en = pages.filter((p) => expectedLang(p.path) === 'en');
+  assert.ok(en.length > 0, 'tidak ada halaman Inggris');
+
+  const offenders = en.filter((p) => /Dikelola oleh/.test(p.text)).map((p) => p.path);
+  assert.equal(offenders.length, 0, `label Indonesia bocor ke halaman Inggris: ${offenders.join(', ')}`);
+});
+
+test('tidak ada teks Indonesia yang tertinggal di halaman Inggris', () => {
+  const markers = ['Dikelola oleh', 'Lompat ke isi', 'Data dekriptor dirujuk'];
+  const offenders = [];
+  for (const page of pages.filter((p) => expectedLang(p.path) === 'en')) {
+    for (const marker of markers) {
+      if (page.text.includes(marker)) offenders.push(`${page.path}: "${marker}"`);
+    }
+  }
+  assert.equal(offenders.length, 0, offenders.join('\n'));
+});
+
 
 test('footer mencantumkan Anon Cyber Team', () => {
   for (const page of pages) {
-    assert.match(page.text, /Dikelola oleh Anon Cyber Team/, `${page.path}: footer tidak menyebut ACT`);
+    assert.match(
+      page.text,
+      /(Dikelola oleh|Managed by) Anon Cyber Team/,
+      `${page.path}: footer tidak menyebut ACT`,
+    );
   }
 });

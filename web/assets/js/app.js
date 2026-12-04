@@ -1,5 +1,7 @@
+import { t } from './i18n.js';
+
 const html = document.documentElement;
-const stored = localStorage.getItem('waluya-theme');
+const stored = localStorage.getItem('pratikara-theme');
 if (stored === 'light' || stored === 'dark') {
   html.dataset.theme = stored;
 } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
@@ -9,7 +11,7 @@ if (stored === 'light' || stored === 'dark') {
 document.querySelector('[data-theme-toggle]')?.addEventListener('click', () => {
   const next = html.dataset.theme === 'dark' ? 'light' : 'dark';
   html.dataset.theme = next;
-  localStorage.setItem('waluya-theme', next);
+  localStorage.setItem('pratikara-theme', next);
 });
 
 const nav = document.querySelector('.site-nav');
@@ -32,9 +34,20 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
+document.querySelector('[data-lang-switch]')?.addEventListener('change', (e) => {
+  location.href = e.currentTarget.value;
+});
+
+// URL kini berbentuk /dekripsi/ dan /en/decryptors/, bukan lagi berkas .html.
+function normalizePath(path) {
+  const clean = path.split(/[?#]/)[0];
+  return clean.endsWith('/') ? clean : `${clean}/`;
+}
+
+const here = normalizePath(location.pathname);
 for (const link of document.querySelectorAll('.nav-list a')) {
-  const here = location.pathname.replace(/\/$/, '/index.html');
-  if (link.getAttribute('href') === here) {
+  if (normalizePath(link.getAttribute('href') ?? '') === here) {
     link.setAttribute('aria-current', 'page');
   }
 }
+

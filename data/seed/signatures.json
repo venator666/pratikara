@@ -1,66 +1,221 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "schemaVersion": 1,
   "items": [
     {
-      "familyId": "akira",
+      "familyId": "777",
       "type": "extension",
-      "value": ".akira"
+      "value": ".777"
     },
     {
-      "familyId": "akira",
+      "familyId": "al-namrood",
+      "type": "extension",
+      "value": ".disappeared"
+    },
+    {
+      "familyId": "al-namrood",
+      "type": "extension",
+      "value": ".read_me"
+    },
+    {
+      "familyId": "al-namrood",
+      "type": "extension",
+      "value": ".unavailable"
+    },
+    {
+      "familyId": "al-namrood",
       "type": "note_name",
-      "value": "akira_readme.txt"
+      "value": "read_me.txt"
     },
     {
-      "familyId": "chaos",
+      "familyId": "apocalypse",
       "type": "extension",
-      "value": ".chaos"
+      "value": ".encryptedfile"
     },
     {
-      "familyId": "rhysida",
+      "familyId": "apocalypse",
       "type": "extension",
-      "value": ".rhysida"
+      "value": ".fuckyourdata"
     },
     {
-      "familyId": "bianlian",
+      "familyId": "apocalypse",
       "type": "extension",
-      "value": ".bianlian"
+      "value": ".how_to_recover_data"
     },
     {
-      "familyId": "teslacrypt",
+      "familyId": "apocalypse",
       "type": "extension",
-      "value": ".ecc"
+      "value": ".securecrypted"
     },
     {
-      "familyId": "teslacrypt",
+      "familyId": "apocalypse",
+      "type": "extension",
+      "value": ".where_my_files"
+    },
+    {
+      "familyId": "apocalypse",
       "type": "note_name",
-      "value": "how to recover"
+      "value": "contact_here_to_recover_your_files.txt"
+    },
+    {
+      "familyId": "apocalypse",
+      "type": "note_name",
+      "value": "how_to_decrypt.txt"
+    },
+    {
+      "familyId": "apocalypse",
+      "type": "note_name",
+      "value": "how_to_recover_data.txt"
+    },
+    {
+      "familyId": "apocalypsevm",
+      "type": "extension",
+      "value": ".how_to_get_back"
+    },
+    {
+      "familyId": "apocalypsevm",
+      "type": "note_name",
+      "value": "how_to_decrypt_your_files.txt"
+    },
+    {
+      "familyId": "apocalypsevm",
+      "type": "note_name",
+      "value": "how_to_decrypt.txt"
+    },
+    {
+      "familyId": "apocalypsevm",
+      "type": "note_name",
+      "value": "how_to_get_back.txt"
+    },
+    {
+      "familyId": "apocalypsevm",
+      "type": "note_name",
+      "value": "readme.txt"
+    },
+    {
+      "familyId": "autolocky",
+      "type": "extension",
+      "value": ".locky"
+    },
+    {
+      "familyId": "badblock",
+      "type": "note_name",
+      "value": "decrypt.html"
+    },
+    {
+      "familyId": "crypboss",
+      "type": "extension",
+      "value": ".r16m01d05"
+    },
+    {
+      "familyId": "cryptinfinite",
+      "type": "extension",
+      "value": ".crinf"
+    },
+    {
+      "familyId": "cryptodefense",
+      "type": "note_name",
+      "value": "how_decrypt.txt"
+    },
+    {
+      "familyId": "fabiansomware",
+      "type": "note_name",
+      "value": "how_to_decrypt_your_files.txt"
+    },
+    {
+      "familyId": "fenixlocker",
+      "type": "note_name",
+      "value": "decrypt.txt"
+    },
+    {
+      "familyId": "hydracrypt",
+      "type": "extension",
+      "value": ".hydracrypt"
+    },
+    {
+      "familyId": "hydracrypt",
+      "type": "extension",
+      "value": ".umbrecrypt"
+    },
+    {
+      "familyId": "keybtc",
+      "type": "note_name",
+      "value": "decrypt_your_files.txt"
+    },
+    {
+      "familyId": "lechiffre",
+      "type": "extension",
+      "value": ".lechiffre"
+    },
+    {
+      "familyId": "megalocker",
+      "type": "note_name",
+      "value": "decrypt_instruction.txt"
+    },
+    {
+      "familyId": "nemucod",
+      "type": "note_name",
+      "value": "decrypt.txt"
+    },
+    {
+      "familyId": "nmoreira",
+      "type": "extension",
+      "value": ".__airacropencrypted"
+    },
+    {
+      "familyId": "nmoreira",
+      "type": "extension",
+      "value": ".maktub"
+    },
+    {
+      "familyId": "radamant",
+      "type": "extension",
+      "value": ".rdm"
+    },
+    {
+      "familyId": "radamant",
+      "type": "extension",
+      "value": ".rrk"
     },
     {
       "familyId": "xorist",
-      "type": "note_name",
-      "value": "how to decrypt files.txt"
-    },
-    {
-      "familyId": "stop-djvu",
-      "type": "note_name",
-      "value": "_readme.txt"
-    },
-    {
-      "familyId": "amnesia",
-      "type": "note_name",
-      "value": "how to recover encrypted files.txt"
-    },
-    {
-      "familyId": "alcatraz",
       "type": "extension",
-      "value": ".alcatraz"
+      "value": ".0jelvv"
     },
     {
-      "familyId": "cryptxxx",
+      "familyId": "xorist",
       "type": "extension",
-      "value": ".crypt"
+      "value": ".5vypsa"
+    },
+    {
+      "familyId": "xorist",
+      "type": "extension",
+      "value": ".6fkr8d"
+    },
+    {
+      "familyId": "xorist",
+      "type": "extension",
+      "value": ".enciphered"
+    },
+    {
+      "familyId": "xorist",
+      "type": "extension",
+      "value": ".n1wlp0"
+    },
+    {
+      "familyId": "xorist",
+      "type": "extension",
+      "value": ".p5tkjw"
+    },
+    {
+      "familyId": "xorist",
+      "type": "extension",
+      "value": ".uslj6m"
+    },
+    {
+      "familyId": "xorist",
+      "type": "extension",
+      "value": ".ynhlv1"
     }
   ]
 }

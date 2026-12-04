@@ -58,11 +58,20 @@
 }
 
 .brand span {
-  display: block;
+  display: flex;
+  flex-direction: column;
   font-size: var(--step--1);
   font-weight: 500;
   color: var(--muted);
   letter-spacing: 0;
+  line-height: 1.25;
+}
+
+.brand-name {
+  font-size: var(--step-0);
+  font-weight: 640;
+  color: var(--ink);
+  letter-spacing: -0.02em;
 }
 
 .site-nav {
@@ -170,6 +179,33 @@
   margin-inline-start: auto;
 }
 
+.lang-wrap {
+  display: flex;
+  align-items: center;
+}
+
+.lang-switch {
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: var(--step--1);
+  cursor: pointer;
+}
+
+.lang-switch:hover {
+  border-color: var(--accent);
+}
+
+@media (min-width: 56.0625rem) {
+  .site-nav {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+  }
+}
+
 .foot-links a {
   display: inline-flex;
   align-items: center;
@@ -190,6 +226,11 @@
     padding-block: var(--space-3);
   }
 
+  /* Nama pemilik turun ke footer; di header ruangnya dibutuhkan tiga kontrol. */
+  .brand .brand-owner {
+    display: none;
+  }
+
   .nav-toggle {
     display: inline-flex;
     margin-inline-start: auto;
@@ -199,10 +240,25 @@
     order: 3;
   }
 
-  .site-nav {
+  .lang-wrap {
     order: 4;
+    flex: 0 1 auto;
+    min-width: 0;
+    max-width: 7.5rem;
+  }
+
+  .lang-switch {
+    max-width: 100%;
+  }
+
+  .site-nav {
+    order: 5;
     flex-basis: 100%;
     margin-inline-start: 0;
+  }
+
+  .site-nav[data-open='false'] {
+    display: none;
   }
 
   .site-nav[data-open='false'] .nav-list {

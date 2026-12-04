@@ -1,8 +1,4 @@
-const STATUS_LABEL = {
-  available: 'Tersedia',
-  partial: 'Sebagian',
-  none: 'Belum ada',
-};
+import { t } from './i18n.js';
 
 function el(tag, props = {}, children = []) {
   const node = document.createElement(tag);
@@ -28,7 +24,7 @@ export function renderRow(item, columns) {
 }
 
 export function statusNode(status) {
-  return el('span', { class: 'status-word', text: STATUS_LABEL[status] ?? STATUS_LABEL.none });
+  return el('span', { class: 'status-word', text: t(`status.${status ?? 'none'}`) });
 }
 
 export function renderTable(tbody, items, columns) {
@@ -38,7 +34,7 @@ export function renderTable(tbody, items, columns) {
 }
 
 export function setCount(node, shown, total) {
-  if (node) node.textContent = `Menampilkan ${shown} dari ${total} entri`;
+  if (node) node.textContent = t('dekripsi.hitung', { shown, total });
 }
 
-export { el, STATUS_LABEL };
+export { el };

@@ -1,21 +1,24 @@
-# Waluya
+# Pratikara
 
 Repositori publik kunci dan alat dekripsi ransomware, untuk korban di Indonesia.
 Dikelola [Anon Cyber Team](https://github.com/anon-cyber-team).
 
-Nama `waluya` berarti pulih kembali.
+Nama `pratikara` berasal dari bahasa Sansekerta, *pratīkāra*, yang berarti penawar atau tindakan balasan.
 
 ## Yang berjalan sekarang
 
-Situs statis 10 halaman dengan 233 dekriptor dari 202 keluarga ransomware, hasil pengambilan
-dari No More Ransom dan Emsisoft. Data diambil sekali, diparse, dideduplikasi, lalu diekspor
-sebagai JSON. Situs membaca JSON itu langsung dari CDN. Tidak ada basis data yang dipanggil
-saat pengunjung membuka halaman.
+Situs statis dalam dua bahasa, 18 halaman, dengan 233 dekriptor dari 202 keluarga ransomware,
+hasil pengambilan dari No More Ransom dan Emsisoft. Data diambil sekali, diparse, dideduplikasi,
+lalu diekspor sebagai JSON. Situs membaca JSON itu langsung dari CDN. Tidak ada basis data yang
+dipanggil saat pengunjung membuka halaman.
 
 ```
-sumber publik  ->  adapter  ->  dedupe + normalisasi  ->  data/seed/*.json  ->  public/
-                                                                                  |
-                                                                        CDN, tanpa backend
+sumber publik  ->  adapter  ->  dedupe + normalisasi  ->  data/seed/*.json
+                                                              |
+                                                     web/i18n/*.json + web/routes.json
+                                                              |
+                                                              v
+                                                     public/  ->  CDN, tanpa backend
 ```
 
 ## Menjalankan
@@ -24,16 +27,40 @@ sumber publik  ->  adapter  ->  dedupe + normalisasi  ->  data/seed/*.json  ->  
 npm install
 npm run build      # web/ + data/seed -> public/
 npm run dev        # http://localhost:4321
-npm test           # 35 test: kontras, copy, arsitektur, adapter, guard ekspor
+npm test           # 49 test: kontras, copy, i18n, arsitektur, adapter, guard ekspor
 ```
 
 Data diambil ulang dari sumber:
 
 ```bash
-node scripts/snapshot.mjs                          # simpan HTML/JSON sumber ke data/fixtures/
+node scripts/snapshot.mjs                               # simpan HTML/JSON sumber ke data/fixtures/
 node --experimental-strip-types src/cli/build-data.ts   # parse, dedupe, tulis data/seed/
+node scripts/build-signatures.mjs                       # turunkan tanda pengenal dari fixture
 npm run build
 ```
+
+## URL
+
+| Bahasa | Beranda | Direktori |
+|---|---|---|
+| `id` (default, di akar) | `/` | `/dekripsi/` |
+| `en` | `/en/` | `/en/decryptors/` |
+
+Tidak ada `.html` di URL. Setiap halaman ditulis sebagai `<slug>/index.html`, jadi directory
+index yang bekerja, bukan aturan rewrite host. Alasannya di `docs/ADR/006-url-tanpa-html.md`.
+
+## Menambah bahasa
+
+Satu berkas katalog, satu baris rute. Nol perubahan kode.
+
+```bash
+# 1. salin web/i18n/en.json menjadi web/i18n/ms.json, terjemahkan nilainya
+# 2. tambahkan "ms" ke web/routes.json
+npm run build
+```
+
+`npm test` akan menolak kalau ada kunci yang tertinggal atau slug yang bentrok. Cakupan awal
+hanya `id` dan `en`; alasannya di `docs/ADR/007-dua-bahasa.md`.
 
 ## Peta repositori
 
@@ -43,12 +70,14 @@ npm run build
 | `src/domain/` | Entity, aturan, dan port. Nol I/O, nol dependency. |
 | `src/infrastructure/sources/` | Satu adapter per sumber. Tempat menambah sumber baru. |
 | `src/cli/build-data.ts` | Pipeline: adapter -> dedupe -> JSON |
-| `web/` | Sumber situs: halaman, CSS, JS, partial layout |
-| `web/build.mjs` | Build: inject layout, hash aset, tulis `public/` |
+| `web/pages/` | Template halaman, teks memakai `{{t:kunci}}` |
+| `web/i18n/` | Katalog string per bahasa |
+| `web/routes.json` | Daftar bahasa aktif dan slug halaman per bahasa |
+| `web/build.mjs` | Build: terjemahan, inject layout, hash aset, tulis `public/` |
 | `public/` | Keluaran build. Satu-satunya folder yang di-deploy. |
 | `data/fixtures/` | Snapshot HTML/JSON sumber, untuk golden test |
 | `data/seed/` | Dataset hasil pipeline, ikut di-commit |
-| `tests/` | Penjaga: kontras, copy, arsitektur, adapter, guard ekspor |
+| `tests/` | Penjaga: kontras, copy, i18n, arsitektur, adapter, guard ekspor |
 | `docs/` | Arsitektur, sumber data, deploy, operasi, ADR |
 
 ## Menambah sumber
@@ -69,6 +98,7 @@ Lihat `docs/SUMBER-DATA.md`.
 ## Lisensi
 
 Kode: belum ditentukan, hubungi Anon Cyber Team.
-Data: rujukan dari sumber publik, atribusi di halaman `sumber-data` dan `docs/SUMBER-DATA.md`.
+Data: rujukan dari sumber publik, atribusi di halaman `disclaimer` dan `docs/SUMBER-DATA.md`.
 Nama keluarga ransomware, nama alat, dan nama vendor adalah milik masing-masing pemegang hak.
 Situs ini tidak berafiliasi dengan No More Ransom, Europol, atau lembaga penegak hukum.
+

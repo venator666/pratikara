@@ -17,7 +17,7 @@ menjalankannya.
 ### 1.1 Siapkan repositori
 
 ```bash
-cd "D:\Anon Cyber Team\Project S\waluya"
+cd "D:\Anon Cyber Team\Project S\pratikara"
 git add .
 git commit -m "Fase 1: situs, dataset, adapter"
 ```
@@ -25,7 +25,7 @@ git commit -m "Fase 1: situs, dataset, adapter"
 Buat repositori kosong di GitHub, lalu:
 
 ```bash
-git remote add origin https://github.com/<akun>/waluya.git
+git remote add origin https://github.com/<akun>/pratikara.git
 git push -u origin main
 ```
 
@@ -39,7 +39,7 @@ seperti ini dibaca banyak orang dan isinya file statis. Selain itu ToS Vercel Ho
 pemakaian non-komersial.
 
 1. Buka `dash.cloudflare.com`, masuk **Workers & Pages**, pilih **Create**, lalu **Pages**.
-2. Hubungkan akun GitHub, pilih repositori `waluya`.
+2. Hubungkan akun GitHub, pilih repositori `pratikara`.
 3. Isi konfigurasi build:
 
 | Field | Nilai |
@@ -50,7 +50,7 @@ pemakaian non-komersial.
 | Root directory | (kosong) |
 | Environment variables | `NODE_VERSION` = `22` |
 
-4. Simpan dan tunggu build pertama. Alamat menjadi `https://waluya.pages.dev`
+4. Simpan dan tunggu build pertama. Alamat menjadi `https://pratikara.pages.dev`
    (atau nama lain yang tersedia).
 
 ### 1.3 Setelah deploy
@@ -58,11 +58,11 @@ pemakaian non-komersial.
 Periksa berurutan:
 
 1. `https://<nama>.pages.dev/` menampilkan halaman depan, bukan 404.
-2. `/dekripsi.html` menampilkan tabel dengan hitungan "Menampilkan 50 dari 233 entri".
+2. `/dekripsi/` menampilkan tabel dengan hitungan "Menampilkan 50 dari 233 entri".
 3. Pencarian "akira" menyaring menjadi satu baris.
 4. Tombol ganti tema bekerja, dan pilihan bertahan setelah muat ulang.
 5. Footer memuat logo dan tulisan "Dikelola oleh Anon Cyber Team".
-6. `/sumber-data.html` menampilkan tabel 9 sumber.
+6. `/en/decryptors/` tampil dalam bahasa Inggris.
 7. DevTools, tab Network, muat ulang. Tidak boleh ada permintaan ke domain pihak ketiga.
 8. Tab Console. Tidak boleh ada error.
 
@@ -73,11 +73,17 @@ file itu otomatis. Memeriksa:
 curl -sI https://<nama>.pages.dev/ | findstr /i "content-security-policy strict-transport"
 ```
 
-### 1.4 Ganti alamat contoh di sitemap
+### 1.4 Set alamat situs
 
-`web/build.mjs` menulis `https://waluya.example` sebagai alamat contoh. Ganti dengan alamat
-sebenarnya: tambahkan `SITE_URL` sebagai environment variable di Cloudflare Pages, lalu pakai
-nilai itu di bagian sitemap dan robots.txt. Tanpa ini, mesin pencari diberi alamat yang salah.
+`web/build.mjs` memakai `SITE_URL` untuk sitemap, robots, dan hreflang. Tanpa itu, nilainya
+`http://localhost:4321` dan mesin pencari diberi alamat yang salah.
+
+Tambahkan environment variable `SITE_URL` = `https://<nama>.pages.dev` di Cloudflare Pages,
+lalu deploy ulang. Saat domain sendiri aktif, ubah nilainya dan deploy lagi.
+
+Karena URL memakai bentuk `/dekripsi/` dan `/en/decryptors/`, tidak ada aturan rewrite yang
+perlu dipasang di host mana pun. Directory index yang bekerja. Alasannya di
+`docs/ADR/006-url-tanpa-html.md`.
 
 
 ## Bagian 2: Setelah membeli domain
@@ -90,9 +96,9 @@ Biaya: hanya domain. Bandwidth tetap tidak dihitung.
 2. Di Cloudflare, tambahkan domain sebagai zone, lalu ganti nameserver di registrar ke
    nameserver Cloudflare yang diberikan.
 3. Tunggu propagasi. Biasanya di bawah satu jam, kadang sampai 24 jam.
-4. Di project Pages, buka **Custom domains**, tambahkan `waluya.id` dan `www.waluya.id`.
+4. Di project Pages, buka **Custom domains**, tambahkan `pratikara.id` dan `www.pratikara.id`.
 5. Cloudflare membuat record DNS-nya otomatis. Kalau tidak, buat manual:
-   - `waluya.id` -> `CNAME` ke `<nama>.pages.dev`
+   - `pratikara.id` -> `CNAME` ke `<nama>.pages.dev`
    - `www` -> `CNAME` ke `<nama>.pages.dev`
 6. Pada SSL/TLS, pilih mode **Full (strict)**. Jangan **Flexible**: mode itu membuat
    pengalihan tak berujung dan memutus header keamanan.
@@ -100,13 +106,13 @@ Biaya: hanya domain. Bandwidth tetap tidak dihitung.
 8. Aktifkan **HSTS** setelah yakin kedua hostname berjalan. HSTS tidak bisa dibatalkan cepat,
    jadi tunggu sampai yakin.
 9. Arahkan `www` ke apex atau sebaliknya dengan **Redirect Rules**, pilih satu arah saja.
-10. Perbarui `SITE_URL` menjadi `https://waluya.id`, lalu deploy ulang.
+10. Perbarui `SITE_URL` menjadi `https://pratikara.id`, lalu deploy ulang.
 
 Periksa:
 
 ```bash
-curl -sI https://waluya.id/ | findstr /i "strict-transport content-security"
-curl -sI http://waluya.id/ | findstr /i "location"
+curl -sI https://pratikara.id/ | findstr /i "strict-transport content-security"
+curl -sI http://pratikara.id/ | findstr /i "location"
 ```
 
 Yang kedua harus membalas `301` ke `https://`.
@@ -161,28 +167,28 @@ kali isinya berubah.
 
 ### 2.3 VPS dengan Nginx
 
-Kalau ingin kendali penuh. Contoh untuk Ubuntu 24.04, domain `waluya.id`.
+Kalau ingin kendali penuh. Contoh untuk Ubuntu 24.04, domain `pratikara.id`.
 
 ```bash
 sudo apt update
 sudo apt install -y nginx certbot python3-certbot-nginx
-sudo mkdir -p /var/www/waluya
+sudo mkdir -p /var/www/pratikara
 ```
 
 Salin `public/` ke server:
 
 ```bash
-rsync -avz --delete public/ user@server:/var/www/waluya/
+rsync -avz --delete public/ user@server:/var/www/pratikara/
 ```
 
-`/etc/nginx/sites-available/waluya`:
+`/etc/nginx/sites-available/pratikara`:
 
 ```nginx
 server {
     listen 80;
     listen [::]:80;
-    server_name waluya.id www.waluya.id;
-    root /var/www/waluya;
+    server_name pratikara.id www.pratikara.id;
+    root /var/www/pratikara;
     index index.html;
 
     charset utf-8;
@@ -223,10 +229,10 @@ server {
 Aktifkan dan minta sertifikat:
 
 ```bash
-sudo ln -s /etc/nginx/sites-available/waluya /etc/nginx/sites-enabled/
+sudo ln -s /etc/nginx/sites-available/pratikara /etc/nginx/sites-enabled/
 sudo nginx -t
 sudo systemctl reload nginx
-sudo certbot --nginx -d waluya.id -d www.waluya.id
+sudo certbot --nginx -d pratikara.id -d www.pratikara.id
 ```
 
 Certbot mengubah blok menjadi `listen 443 ssl` dan menambahkan pengalihan dari port 80.
@@ -298,7 +304,7 @@ Dipakai saat berpindah dari `*.pages.dev` ke domain sendiri.
 
 1. Catat semua URL lama yang mungkin sudah dibagikan orang.
 2. Setelah domain aktif, tambahkan pengalihan permanen dari alamat lama. Di Cloudflare,
-   gunakan **Redirect Rules**: `waluya.pages.dev/*` ke `https://waluya.id/$1`, status `301`.
+   gunakan **Redirect Rules**: `pratikara.pages.dev/*` ke `https://pratikara.id/$1`, status `301`.
 3. Perbarui `SITE_URL`, deploy ulang, periksa `sitemap.xml` memuat domain baru.
 4. Daftarkan domain ke Google Search Console dan Bing Webmaster. Kirim sitemap.
 5. Periksa `robots.txt` menunjuk sitemap di domain baru.

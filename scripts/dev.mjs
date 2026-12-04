@@ -19,24 +19,59 @@ const TYPES = {
 };
 
 function resolvePath(url) {
-  const clean = decodeURIComponent(url.split('?')[0]).replace(/\/$/, '/index.html');
+  const clean = decodeURIComponent(url.split('?')[0]);
   const target = join(ROOT, normalize(clean));
   if (!target.startsWith(ROOT)) return null;
   return target;
 }
 
+async function isDir(path) {
+  try {
+    return (await stat(path)).isDirectory();
+  } catch {
+    return false;
+  }
+}
+
+async function exists(path) {
+  try {
+    await stat(path);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 const server = createServer(async (req, res) => {
+  const urlPath = decodeURIComponent((req.url ?? '/').split('?')[0]);
   let target = resolvePath(req.url ?? '/');
 
-  try {
-    if (target && (await stat(target)).isDirectory()) target = join(target, 'index.html');
-  } catch {
-    target = null;
+  // URL tanpa .html: coba berkas, lalu direktori berisi index.html, lalu alihkan.
+  if (target && !(await exists(target))) {
+    if (await exists(join(target, 'index.html'))) {
+      if (!urlPath.endsWith('/')) {
+        res.writeHead(301, { location: `${urlPath}/` });
+        res.end();
+        return;
+      }
+    } else {
+      target = null;
+    }
+  }
+
+  if (target && (await isDir(target))) {
+    target = join(target, 'index.html');
   }
 
   if (!target) {
-    res.writeHead(404, { 'content-type': 'text/plain; charset=utf-8' });
-    res.end('404');
+    try {
+      const body = await readFile(join(ROOT, '404.html'));
+      res.writeHead(404, { 'content-type': TYPES['.html'] });
+      res.end(body);
+    } catch {
+      res.writeHead(404, { 'content-type': 'text/plain; charset=utf-8' });
+      res.end('404');
+    }
     return;
   }
 
@@ -48,15 +83,8 @@ const server = createServer(async (req, res) => {
     });
     res.end(body);
   } catch {
-    const fallback = join(ROOT, '404.html');
-    try {
-      const body = await readFile(fallback);
-      res.writeHead(404, { 'content-type': TYPES['.html'] });
-      res.end(body);
-    } catch {
-      res.writeHead(404, { 'content-type': 'text/plain; charset=utf-8' });
-      res.end('404');
-    }
+    res.writeHead(404, { 'content-type': 'text/plain; charset=utf-8' });
+    res.end('404');
   }
 });
 

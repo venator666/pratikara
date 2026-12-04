@@ -1,19 +1,12 @@
-<!-- title: Direktori dekriptor: Waluya -->
-<!-- description: Daftar alat dekripsi ransomware beserta keluarga yang ditangani, vendor pembuat, dan status ketersediaannya. -->
+<!-- title: {{t:dekripsi.judul}} -->
+<!-- description: {{t:dekripsi.deskripsi}} -->
 <section class="section">
   <div class="wrap">
-    <h1>Direktori dekriptor</h1>
-    <p class="lede">
-      Cari nama keluarga ransomware, nama ekstensi file, atau nama alatnya.
-      Sebelum menjalankan alat apa pun, hapus dulu malware-nya. Kalau tidak, file akan terenkripsi ulang.
-    </p>
+    <h1>{{t:dekripsi.h1}}</h1>
+    <p class="lede">{{t:dekripsi.lede}}</p>
 
     <div class="callout mt-5">
-      <p>
-        <strong>Baca dulu.</strong> Hapus malware dari sistem sebelum menjalankan alat dekripsi.
-        Jalankan alat dari media terpisah bila memungkinkan, dan simpan salinan file terenkripsi
-        pada disk lain supaya kegagalan tidak menghilangkan data asli.
-      </p>
+      <p><strong>{{t:dekripsi.peringatanJudul}}</strong> {{t:dekripsi.peringatanIsi}}</p>
     </div>
   </div>
 </section>
@@ -22,29 +15,30 @@
   <div class="wrap">
     <div class="toolbar">
       <div class="field">
-        <label for="cari">Cari</label>
-        <input id="cari" type="search" placeholder="misalnya akira, .akira, atau nama alat" autocomplete="off" data-search>
+        <label for="cari">{{t:dekripsi.cariLabel}}</label>
+        <input id="cari" type="search" placeholder="{{t:dekripsi.cariPlaceholder}}" autocomplete="off" data-search>
       </div>
       <fieldset class="chips">
-        <legend>Status</legend>
-        <button class="chip" type="button" aria-pressed="true" data-status-filter="all">Semua</button>
-        <button class="chip" type="button" aria-pressed="false" data-status-filter="available">Tersedia</button>
-        <button class="chip" type="button" aria-pressed="false" data-status-filter="partial">Sebagian</button>
-        <button class="chip" type="button" aria-pressed="false" data-status-filter="none">Belum ada</button>
+        <legend>{{t:dekripsi.filterLabel}}</legend>
+        <button class="chip" type="button" aria-pressed="true" data-status-filter="all">{{t:dekripsi.filterSemua}}</button>
+        <button class="chip" type="button" aria-pressed="false" data-status-filter="available">{{t:status.available}}</button>
+        <button class="chip" type="button" aria-pressed="false" data-status-filter="partial">{{t:status.partial}}</button>
+        <button class="chip" type="button" aria-pressed="false" data-status-filter="none">{{t:status.none}}</button>
       </fieldset>
     </div>
 
-    <p class="result-count" role="status" aria-live="polite" data-count>Memuat daftar</p>
+    <p class="result-count" role="status" aria-live="polite" data-count>{{t:dekripsi.memuat}}</p>
+
     <div class="table-scroll mt-4">
       <table>
-        <caption class="sr-only">Daftar alat dekripsi ransomware</caption>
+        <caption class="sr-only">{{t:dekripsi.tabelCaption}}</caption>
         <thead>
           <tr>
-            <th scope="col">Keluarga</th>
-            <th scope="col">Ekstensi</th>
-            <th scope="col">Alat</th>
-            <th scope="col">Pembuat</th>
-            <th scope="col">Status</th>
+            <th scope="col">{{t:dekripsi.kolomKeluarga}}</th>
+            <th scope="col">{{t:dekripsi.kolomEkstensi}}</th>
+            <th scope="col">{{t:dekripsi.kolomAlat}}</th>
+            <th scope="col">{{t:dekripsi.kolomPembuat}}</th>
+            <th scope="col">{{t:dekripsi.kolomStatus}}</th>
           </tr>
         </thead>
         <tbody data-rows></tbody>
@@ -52,31 +46,20 @@
     </div>
 
     <div class="empty mt-4" hidden data-empty>
-      <h2>Tidak ada hasil untuk "<span data-empty-query></span>"</h2>
-      <p>
-        Coba nama ekstensi file Anda, misalnya <code>.akira</code>, atau nama alat yang disebut
-        di catatan tebusan. Kalau tetap kosong, kemungkinan keluarga ransomware Anda belum punya
-        alat dekripsi publik.
-      </p>
+      <h2>{{t:dekripsi.kosongJudul}} <span data-empty-query></span></h2>
+      <p>{{t:dekripsi.kosongIsi}}</p>
     </div>
 
     <p class="mt-5">
-      <button class="btn btn--quiet" type="button" hidden data-more>Muat 50 lagi</button>
+      <button class="btn btn--quiet" type="button" hidden data-more>{{t:dekripsi.muatLagi}}</button>
     </p>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap prose">
-    <h2>Kalau keluarga Anda tidak ada di daftar</h2>
-    <p>
-      Berarti belum ada alat dekripsi publik untuk keluarga itu. Yang bisa dilakukan: simpan file
-      terenkripsi dan catatan tebusan, jangan hapus apa pun, lalu laporkan. Catatan tebusan adalah
-      bukti paling berguna bagi analis untuk mengenali keluarga dan mencari kelemahannya.
-    </p>
-    <p>
-      <a href="/lapor.html">Kanal pelaporan yang bisa dipakai</a> dan
-      <a href="/identifikasi.html">cara mengenali keluarga dari catatan tebusan</a>.
-    </p>
+    <h2>{{t:dekripsi.tidakAdaJudul}}</h2>
+    <p>{{t:dekripsi.tidakAda1}}</p>
+    <p>{{t:dekripsi.tidakAda2}}</p>
   </div>
 </section>

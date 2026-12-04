@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import type { FetchCtx, RawDoc } from '../../domain/ports/source-adapter.ts';
 
-const UA = `WaluyaBot/0.1 (+${process.env.CONTACT_EMAIL ?? 'https://github.com/anon-cyber-team/waluya'})`;
+const UA = `PratikaraBot/0.1 (+${process.env.CONTACT_EMAIL ?? 'https://github.com/anon-cyber-team/pratikara'})`;
 
 type Options = {
   minDelayMs: number;

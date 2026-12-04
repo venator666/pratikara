@@ -75,21 +75,6 @@
     "adapter": "src/infrastructure/sources/avast.ts"
   },
   {
-    "id": "trendmicro",
-    "name": "Trend Micro Ransomware Decryptor",
-    "url": "https://www.trendmicro.com/en_us/forHome/home-user/ransomware-decryptor.html",
-    "type": "html scrape",
-    "cadence": "bulanan",
-    "auth": "none",
-    "cadenceKey": "monthly",
-    "count": 0,
-    "lastSync": null,
-    "status": "belum jalan",
-    "statusKey": "none",
-    "license": "Halaman publik Trend Micro. Nama alat dikutip sebagai fakta.",
-    "adapter": "src/infrastructure/sources/trendmicro.ts"
-  },
-  {
     "id": "bitdefender",
     "name": "Bitdefender Decryption Tools",
     "url": "https://www.bitdefender.com/consumer/support/answer/29358/",

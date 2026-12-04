@@ -1,4 +1,5 @@
 import { el, renderTable, setCount, statusNode } from './table.js';
+import { t } from './i18n.js';
 
 const PAGE_SIZE = 50;
 const tbody = document.querySelector('[data-rows]');
@@ -14,7 +15,7 @@ let activeStatus = 'all';
 
 const COLUMNS = [
   { class: 'family', value: (d) => d.family },
-  { class: 'ext', value: (d) => (d.extensions?.length ? d.extensions.join(' ') : '—') },
+  { class: 'ext', value: (d) => (d.extensions?.length ? d.extensions.join(' ') : t('dekripsi.tanpaEkstensi')) },
   { value: (d) => d.tool },
   { value: (d) => d.vendor },
   { value: (d) => statusNode(d.status ?? 'none'), html: true },

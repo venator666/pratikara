@@ -1,38 +1,31 @@
-<!-- title: Waluya: repositori kunci dan alat dekripsi ransomware -->
-<!-- description: Periksa apakah file terenkripsi Anda punya alat dekripsi publik. Data dari sumber terbuka, dikelola Anon Cyber Team. -->
+<!-- title: {{t:beranda.judul}} -->
+<!-- description: {{t:beranda.deskripsi}} -->
 <section class="section">
   <div class="wrap">
-    <h1>File Anda terenkripsi. Sekarang apa?</h1>
-    <p class="lede">
-      Periksa dulu apakah keluarga ransomware yang menyerang Anda punya alat dekripsi publik.
-      Kalau ada, Anda tidak perlu membayar. Kalau belum ada, kami beri tahu apa yang masih bisa diselamatkan.
-    </p>
+    <h1>{{t:beranda.h1}}</h1>
+    <p class="lede">{{t:beranda.lede}}</p>
 
     <div class="triage-box">
-      <div class="dropzone" data-dropzone>
+      <div class="dropzone">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
           <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3M12 3v14M7 8l5-5 5 5" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
-        <strong>Mulai dari satu file yang terenkripsi</strong>
-        <span>File dibaca di browser ini saja, tidak dikirim ke server mana pun. Kalau lebih suka mencari manual, direktori dekriptor bisa dibuka langsung.</span>
+        <strong>{{t:beranda.mulai}}</strong>
+        <span>{{t:beranda.mulaiCatatan}}</span>
         <div class="dropzone-actions">
-          <a class="btn" href="/identifikasi.html">Periksa file</a>
-          <a class="btn btn--quiet" href="/dekripsi.html">Cari di direktori</a>
+          <a class="btn" href="{{link:identifikasi}}">{{t:beranda.periksa}}</a>
+          <a class="btn btn--quiet" href="{{link:dekripsi}}">{{t:beranda.cari}}</a>
         </div>
       </div>
 
       <div class="metrics">
         <div class="metric">
-          <b>{{TOTAL_PRIMARY}}</b>
-          <span>keluarga punya alat dekripsi</span>
+          <b>{{TOTAL_FAMILIES}}</b>
+          <span>{{t:beranda.metrikKeluarga}}</span>
         </div>
         <div class="metric">
           <b>{{TOTAL_DECRYPTORS}}</b>
-          <span>entri di daftar</span>
-        </div>
-        <div class="metric">
-          <b>{{TOTAL_SOURCES}}</b>
-          <span>sumber dipantau</span>
+          <span>{{t:beranda.metrikEntri}}</span>
         </div>
       </div>
     </div>
@@ -41,72 +34,40 @@
 
 <section class="section">
   <div class="wrap">
-    <span class="section-label">Pilih jalan</span>
+    <span class="section-label">{{t:beranda.label}}</span>
     <div class="paths">
       <div class="path path--lead">
-        <h2>Saya punya file terenkripsi</h2>
-        <p>Telusuri direktori dekriptor. Cari nama keluarga ransomware, nama ekstensi file, atau nama alatnya.</p>
-        <a class="btn" href="/dekripsi.html">Buka direktori dekriptor</a>
+        <h2>{{t:beranda.jalur1Judul}}</h2>
+        <p>{{t:beranda.jalur1Isi}}</p>
+        <a class="btn" href="{{link:dekripsi}}">{{t:beranda.jalur1Tombol}}</a>
       </div>
       <div class="path">
-        <h3>Saya punya catatan tebusan</h3>
-        <p>Catatan tebusan biasanya menyebut nama keluarga ransomware. Itu titik awal yang paling akurat.</p>
-        <a class="btn btn--quiet" href="/identifikasi.html">Cara membaca catatan</a>
+        <h3>{{t:beranda.jalur2Judul}}</h3>
+        <p>{{t:beranda.jalur2Isi}}</p>
+        <a class="btn btn--quiet" href="{{link:identifikasi}}">{{t:beranda.jalur2Tombol}}</a>
       </div>
       <div class="path">
-        <h3>Saya belum yakin</h3>
-        <p>Baca dulu apa yang terjadi saat ransomware berjalan, dan langkah pertama yang aman.</p>
-        <a class="btn btn--quiet" href="/pencegahan.html">Langkah pertama</a>
+        <h3>{{t:beranda.jalur3Judul}}</h3>
+        <p>{{t:beranda.jalur3Isi}}</p>
+        <a class="btn btn--quiet" href="{{link:pencegahan}}">{{t:beranda.jalur3Tombol}}</a>
       </div>
     </div>
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap">
-    <span class="section-label">Baru ditambahkan</span>
-    <h2>Dekriptor terbaru di daftar</h2>
-    <ul class="news-list" data-latest>
-      <li>
-        <time datetime="{{UPDATED_ISO}}">{{UPDATED_HUMAN}}</time>
-        <a href="/dekripsi.html">Lihat seluruh daftar dekriptor</a>
-      </li>
-    </ul>
+  <div class="wrap prose">
+    <h2>{{t:beranda.apaJudul}}</h2>
+    <p>{{t:beranda.apa1}}</p>
+    <p>{{t:beranda.apa2}}</p>
+    <p>{{t:beranda.apa3}}</p>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap prose">
-    <h2>Apa yang sebenarnya terjadi</h2>
-    <p>
-      Ransomware mengenkripsi file Anda memakai kunci yang hanya diketahui penyerang. Tanpa kunci itu,
-      file tidak bisa dibuka dengan cara biasa. Membayar tidak menjamin kunci diberikan, dan uang Anda
-      membiayai serangan berikutnya.
-    </p>
-    <p>
-      Yang sering tidak disampaikan: banyak keluarga ransomware sudah punya alat dekripsi publik. Alat itu
-      dibuat vendor keamanan, peneliti, atau lembaga penegak hukum yang berhasil mendapatkan kuncinya.
-      Sebagian berasal dari kesalahan implementasi di sisi penyerang, sebagian dari operasi penyitaan server.
-    </p>
-    <p>
-      Karena itu kami menyimpan daftarnya. Bukan karena kami bisa memulihkan file Anda, tapi karena
-      daftar yang terawat membuat Anda tidak perlu menebak, dan tidak perlu membayar untuk sesuatu
-      yang sebenarnya sudah tersedia gratis.
-    </p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap prose">
-    <h2>Kenapa Anon Cyber Team menyimpan daftar ini</h2>
-    <p>
-      Daftar dekriptor yang tersebar di banyak situs vendor sulit dipakai saat Anda sedang panik.
-      Kami mengumpulkannya di satu tempat, mencatat dari mana setiap entri berasal, dan menyimpan
-      tanggal verifikasinya. Kalau sebuah entri tidak lagi bisa dipercaya, kami tandai, bukan diam-diam menghapus.
-    </p>
-    <p>
-      Kami tidak meminta file Anda. Kami tidak memasang iklan. Kami tidak menjual apa pun.
-      <a href="/tentang.html">Tentang proyek ini</a> menjelaskan batasannya.
-    </p>
+    <h2>{{t:beranda.kenapaJudul}}</h2>
+    <p>{{t:beranda.kenapa1}}</p>
+    <p>{{t:beranda.kenapa2}}</p>
   </div>
 </section>

@@ -93,12 +93,16 @@ menit berarti mengambil dua endpoint butuh dua menit; pipeline harus menghormati
 
 | Sumber | Jenis | Catatan |
 |---|---|---|
-| Kaspersky No Ransom | HTML | `noransom.kaspersky.com`, terverifikasi 200 |
+| Kaspersky No Ransom | HTML | `noransom.kaspersky.com`, terverifikasi 200 dan aktif |
 | Avast Decryption Tools | HTML | Membalas 403 ke fetch tanpa header browser; butuh penanganan khusus |
-| Trend Micro Decryptor | HTML | Halaman tunggal, satu alat untuk banyak keluarga |
 | Bitdefender | manual | Membalas 403 ke pengambilan otomatis. Entri dikurasi tangan, ditandai `manual` |
 | ransomwatch | HTML/repo | Nama dan alias grup, untuk normalisasi |
 | Advisory lembaga | manual | CISA StopRansomware, Europol. Sumber kunci hasil operasi penegakan hukum |
+
+**Trend Micro: dibuang.** Halaman `trendmicro.com/en_us/forHome/home-user/ransomware-decryptor.html`
+diverifikasi membalas HTTP 404 pada 4 Desember 2026. Halaman itu sudah tidak ada, bukan
+diblokir. Entri Trend Micro tetap muncul di dataset karena dibawa oleh No More Ransom, yang
+mendistribusikan alatnya lewat tautan langsung.
 
 ## Sumber yang sengaja tidak diotomatiskan
 
@@ -113,7 +117,7 @@ memanggilnya. Mengakali endpoint POST-nya akan rapuh dan melanggar batas pemakai
 ## Aturan pengambilan
 
 1. Hormati `robots.txt`. Kalau jalur dilarang, adapter tidak dijalankan.
-2. Sertakan `User-Agent` yang memuat kontak. Saat ini `WaluyaBot/0.1 (+CONTACT_EMAIL)`.
+2. Sertakan `User-Agent` yang memuat kontak. Saat ini `PratikaraBot/0.1 (+CONTACT_EMAIL)`.
 3. Jeda minimal antar permintaan ke host yang sama, sesuai `meta.rateLimit.minDelayMs`.
 4. Retry maksimal dua kali, hanya untuk kegagalan jaringan dan status 5xx. Status 403 dan 404
    tidak di-retry, karena mengulang tidak akan mengubah hasil.
