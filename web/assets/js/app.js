@@ -35,6 +35,11 @@ document.addEventListener('keydown', (e) => {
 });
 
 document.querySelector('[data-lang-switch]')?.addEventListener('change', (e) => {
+  try {
+    localStorage.setItem('pratikara-lang', e.currentTarget.value.startsWith('/en') ? 'en' : 'id');
+  } catch {
+    /* penyimpanan diblokir, navigasi tetap jalan */
+  }
   location.href = e.currentTarget.value;
 });
 

@@ -204,11 +204,231 @@ function alternates(slug) {
     .join('\n');
 }
 
+// Halaman netral tidak punya URL kedua, jadi pemilih bahasa hanya menyimpan pilihan
+// dan menukar label di tempat. Tidak ada navigasi, tidak ada muat ulang.
+function langSwitchNeutral() {
+  const options = routes.languages
+    .map((code) => `<option value="${code}">${catalogs[code].label}</option>`)
+    .join('');
+  const label = `Bahasa / Language`;
+  return `<div class="lang-wrap"><label class="sr-only" for="lang-switch">${label}</label><select class="lang-switch" id="lang-switch" data-lang-neutral>${options}</select></div>`;
+}
+
 const builtFiles = [];
 let notFound = null;
 
+// Halaman keluarga berisi nama diri dan angka yang sama di semua bahasa. Isinya tidak
+// digandakan per bahasa; labelnya dua bahasa sekaligus dan CSS yang memilih.
+// Halaman prosa tetap satu berkas per bahasa.
+const FAMILY_PAGE = readFileSync(join(WEB, 'pages', 'keluarga.html'), 'utf8');
+
+const L = {
+  unduh: { id: 'Unduh alat', en: 'Download tool' },
+  buka: { id: 'Buka halaman vendor', en: 'Open vendor page' },
+  panduan: { id: 'Panduan cara pakai', en: 'How-to guide' },
+  oleh: { id: 'Dibuat oleh', en: 'Made by' },
+  versi: { id: 'Versi', en: 'Version' },
+  rilis: { id: 'Dirilis', en: 'Released' },
+  ekstensi: { id: 'Ekstensi terkait', en: 'Related extensions' },
+  diperiksa: { id: 'Terakhir diperiksa', en: 'Last checked' },
+  keyakinan: { id: 'Keyakinan', en: 'Confidence' },
+  sumber: { id: 'Sumber', en: 'Sources' },
+  alat: { id: 'alat tersedia untuk keluarga ini', en: 'tools available for this family' },
+  tanpaEkstensi: { id: 'tidak tercatat', en: 'not recorded' },
+};
+
+const both = (key) =>
+  `<span class="l-id">${L[key].id}</span><span class="l-en">${L[key].en}</span>`;
+
+const SOURCE_LABEL = { nomoreransom: 'No More Ransom', emsisoft: 'Emsisoft' };
+
+function esc(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function formatDate(iso) {
+  if (!iso) return null;
+  return new Date(iso).toLocaleDateString('id-ID', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+  });
+}
+
+function metaRow(label, value) {
+  if (!value) return '';
+  return `<div class="meta-row"><dt>${both(label)}</dt><dd>${value}</dd></div>`;
+}
+
+function actionButtons(item) {
+  const primaryLabel = item.linkKind === 'file' ? 'unduh' : 'buka';
+  const parts = [
+    `<a class="btn" href="${esc(item.url)}" rel="noopener noreferrer nofollow">${both(primaryLabel)}</a>`,
+  ];
+
+  // Tombol kedua hanya kalau tujuannya berbeda DAN labelnya tidak kembar. Emsisoft
+  // memberi downloadUrl yang juga halaman, jadi tanpa penjaga ini tombolnya tampil dua kali
+  // dengan tulisan yang sama.
+  if (item.downloadUrl && item.downloadUrl !== item.url) {
+    const isFile = /\.(exe|zip|msi|dmg|pkg|7z)$/i.test(item.downloadUrl);
+    const label = isFile ? 'unduh' : 'buka';
+    if (label !== primaryLabel) {
+      parts.push(
+        `<a class="btn btn--quiet" href="${esc(item.downloadUrl)}" rel="noopener noreferrer nofollow">${both(
+          label,
+        )}</a>`,
+      );
+    }
+  }
+
+  if (item.howtoUrl && item.howtoUrl !== item.url) {
+    parts.push(
+      `<a class="btn btn--quiet" href="${esc(item.howtoUrl)}" rel="noopener noreferrer nofollow">${both(
+        'panduan',
+      )}</a>`,
+    );
+  }
+
+  return `<div class="tool-actions">${parts.join('')}</div>`;
+}
+
+function toolCard(item) {
+  const sources = item.sources.map((s) => SOURCE_LABEL[s] ?? s).join(', ');
+  const extensions = item.extensions?.length
+    ? item.extensions.map((e) => `<code>${esc(e)}</code>`).join(' ')
+    : both('tanpaEkstensi');
+
+  // Dua vendor bisa memakai nama alat yang sama persis. Nama vendor ditampilkan di
+  // judul supaya keduanya bisa dibedakan tanpa membaca bagian metadata.
+  const heading = `${esc(item.tool)} <span class="tool-vendor">${esc(item.vendor)}</span>`;
+
+  return `<article class="tool-card">
+  <h2>${heading}</h2>
+  <dl class="meta-list">
+    ${metaRow('versi', item.version ? esc(item.version) : '')}
+    ${metaRow('rilis', item.releasedAt ? formatDate(item.releasedAt) : '')}
+    ${metaRow('ekstensi', extensions)}
+    ${metaRow('diperiksa', formatDate(item.verifiedAt))}
+    ${metaRow('keyakinan', `${item.confidence} / 100`)}
+    ${metaRow('sumber', esc(sources))}
+  </dl>
+  ${actionButtons(item)}
+</article>`;
+}
+
+const ROUTE_MAP = {};
+for (const key of Object.keys(catalogs[routes.default].paths)) {
+  // "beranda" punya slug kosong; tanpa penjaga ini href-nya jadi "//" dan itu
+  // URL protocol-relative, bukan beranda.
+  ROUTE_MAP[key] = catalogs[routes.default].paths[key]
+    ? `/${catalogs[routes.default].paths[key]}/`
+    : '/';
+}
+
+const ALT_ROUTES = {};
+for (const code of routes.languages) {
+  if (code === routes.default) continue;
+  ALT_ROUTES[code] = Object.fromEntries(
+    Object.keys(catalogs[code].paths).map((key) => [
+      key,
+      catalogs[code].paths[key] ? `/${code}/${catalogs[code].paths[key]}/` : `/${code}/`,
+    ]),
+  );
+}
+
+function buildFamilyPage(family, items) {
+  const name = esc(family.name);
+  const count = items.length;
+
+  const ledeId = family.summary
+    ? `Alat dekripsi untuk file yang dienkripsi oleh ${esc(family.summary)}.`
+    : `Alat dekripsi untuk keluarga ransomware ${name}.`;
+  const ledeEn = family.summary
+    ? `Decryption tools for files encrypted by ${esc(family.summary)}.`
+    : `Decryption tools for the ${name} ransomware family.`;
+
+  const tools =
+    count > 1
+      ? `<p class="result-count">${count} ${both('alat')}</p>\n${items.map(toolCard).join('\n')}`
+      : items.map(toolCard).join('\n');
+
+  const body = FAMILY_PAGE
+    .replace(/<!--[\s\S]*?-->/g, '')
+    .replace(/\{\{name\}\}/g, name)
+    .replace(/\{\{ledeId\}\}/g, ledeId)
+    .replace(/\{\{ledeEn\}\}/g, ledeEn)
+    .replace(/\{\{tools\}\}/g, tools)
+    .replace(/href="\{\{link:([\w-]+)\}\}"/g, (_, k) => `href="${ROUTE_MAP[k]}" data-route="${k}"`)
+    .replace(/\{\{link:([\w-]+)\}\}/g, (_, k) => ROUTE_MAP[k]);
+
+  const title = count > 1 ? `${family.name}: ${count} alat dekripsi` : `${family.name}: alat dekripsi`;
+  const desc = family.summary
+    ? `Alat dekripsi untuk file yang dienkripsi oleh ${family.summary}. ${count} alat dengan sumber dan tanggal verifikasi.`
+    : `Alat dekripsi untuk keluarga ransomware ${family.name}.`;
+
+  // Tautan nav perlu tahu kedua alamat, supaya pilihan bahasa ikut terbawa saat berpindah
+  // halaman. href diisi versi bahasa default; data-route dipakai lang.js untuk menimpanya.
+  const withRoutes = (html) =>
+    html
+      .replace(/href="\{\{link:([\w-]+)\}\}"/g, (_, key) => `href="${ROUTE_MAP[key]}" data-route="${key}"`)
+      .replace(/\{\{t:([\w.]+)\}\}/g, (_, key) => flatCatalogs[routes.default].get(key) ?? '');
+  return `<!DOCTYPE html>
+<html lang="${routes.default}" dir="${catalogs[routes.default].dir}" data-theme="light" data-lang-mode="neutral">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${esc(title)} | Pratikara</title>
+  <meta name="description" content="${esc(desc)}">
+  <link rel="icon" href="${assetMap.get('/assets/img/favicon.svg') ?? '/favicon.svg'}" type="image/svg+xml">
+  ${CSS.map((f) => `<link rel="stylesheet" href="${assetMap.get(`/assets/css/${f}`) ?? `/assets/css/${f}`}">`).join('\n  ')}
+  <script type="application/json" id="lang-routes">${JSON.stringify(ALT_ROUTES)}</script>
+  <script src="${assetMap.get('/assets/js/lang.js') ?? '/assets/js/lang.js'}"></script>
+  <script src="${assetMap.get('/assets/js/app.js') ?? '/assets/js/app.js'}" type="module" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">${SKIP_LINK[routes.default]}</a>
+${withRoutes(replaceTokens(nav, routes.default)).replace('{{lang}}', langSwitchNeutral())}
+<main id="main">
+${body}
+</main>
+${withRoutes(replaceTokens(footer, routes.default))}
+</body>
+</html>
+`;
+}
+
+const familyItems = new Map();
+for (const item of decryptors.items ?? []) {
+  const list = familyItems.get(item.familySlug) ?? [];
+  list.push(item);
+  familyItems.set(item.familySlug, list);
+}
+
+let familyPageCount = 0;
+for (const family of families.items ?? []) {
+  const items = (familyItems.get(family.slug) ?? []).sort(
+    (a, b) => (b.vendor === 'Emsisoft') - (a.vendor === 'Emsisoft') || a.tool.localeCompare(b.tool),
+  );
+  if (items.length === 0) continue;
+
+  const out = join(PUBLIC, catalogs[routes.default].paths.dekripsi, family.slug, 'index.html');
+  mkdirSync(dirname(out), { recursive: true });
+  writeFileSync(out, buildFamilyPage(family, items));
+  builtFiles.push({
+    code: routes.default,
+    pageKey: 'keluarga',
+    url: `/${catalogs[routes.default].paths.dekripsi}/${family.slug}/`,
+  });
+  familyPageCount += 1;
+}
+
 for (const file of pages) {
   const slug = pageFileKey(file);
+  if (slug === 'keluarga') continue;
   const raw = readFileSync(join(WEB, 'pages', file), 'utf8');
 
   for (const code of routes.languages) {
@@ -247,6 +467,7 @@ for (const file of pages) {
 ${alternates(pageKey)}
   <link rel="icon" href="${assetMap.get('/assets/img/favicon.svg') ?? '/favicon.svg'}" type="image/svg+xml">
   ${CSS.map((f) => `<link rel="stylesheet" href="${assetMap.get(`/assets/css/${f}`) ?? `/assets/css/${f}`}">`).join('\n  ')}
+  <script src="${assetMap.get('/assets/js/lang.js') ?? '/assets/js/lang.js'}"></script>
   <script src="${assetMap.get('/assets/js/app.js') ?? '/assets/js/app.js'}" type="module" defer></script>
   ${scripts.join('\n  ')}
 ${i18nJson}

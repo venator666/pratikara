@@ -1,8 +1,16 @@
 import * as cheerio from 'cheerio';
-import { CandidateSchema, type Candidate } from '../../domain/entities/candidate.ts';
+import { CandidateSchema, cleanTool, cleanVendor, type Candidate } from '../../domain/entities/candidate.ts';
 import type { ParseResult, RawDoc, SourceAdapter } from '../../domain/ports/source-adapter.ts';
 
 const PAGE = 'https://www.nomoreransom.org/en/decryption-tools.html';
+
+// Kalimat sumber selalu berpola "X is designed to decrypt files encrypted by Y."
+// Yang disimpan hanya bagian Y, tanpa menyebut nama alat, supaya tidak bergantung pada vendor.
+function summaryFamily(text: string): string | null {
+  const match = text.match(/is designed to decrypt files encrypted by\s+(.+?)\s*$/i);
+  const name = match?.[1]?.replace(/\.$/, '').trim();
+  return name && name.length >= 2 && name.length <= 120 ? name : null;
+}
 
 // Markup: ul#ransomList > li > .expandable > h2 + .expandable-content ul.grid-layout > li per tool.
 // Tidak ada class per tool di level item, jadi teks vendor diambil dari "Tool made by X".
@@ -60,15 +68,18 @@ export const nomoreransom: SourceAdapter<Candidate> = {
           return;
         }
 
+        const firstParagraph = $tool.find('p').first().text().replace(/\s+/g, ' ').trim();
+
         const absolute = (href: string | undefined) =>
           href ? new URL(href, PAGE).toString() : null;
 
         const parsed = CandidateSchema.safeParse({
           family,
-          tool: toolName,
-          vendor,
+          tool: cleanTool(toolName),
+          vendor: cleanVendor(toolName, vendor),
           url: absolute(url),
           howtoUrl: absolute(howto.attr('href')),
+          summary: summaryFamily(firstParagraph),
           extensions: [],
           sourceId: 'nomoreransom',
           sourceUrl: PAGE,

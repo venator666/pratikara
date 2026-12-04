@@ -7,6 +7,7 @@ export type DecryptorRecord = {
   id: string;
   family: string;
   familyKey: string;
+  familySlug: string;
   aliases: string[];
   extensions: string[];
   tool: string;
@@ -14,6 +15,8 @@ export type DecryptorRecord = {
   url: string | null;
   howtoUrl: string | null;
   downloadUrl: string | null;
+  linkKind: 'file' | 'page';
+  summary: string | null;
   version: string | null;
   releasedAt: string | null;
   status: TriageStatus;
@@ -22,6 +25,14 @@ export type DecryptorRecord = {
   confidence: number;
   verifiedAt: string;
 };
+
+// Alamat yang menunjuk berkas langsung bisa diberi label "Unduh". Sisanya halaman vendor,
+// dan menyebutnya "Unduh" akan menyesatkan.
+const FILE_URL = /\.(exe|zip|msi|dmg|pkg|7z)$/i;
+
+export function isDirectFile(url: string | null): boolean {
+  return Boolean(url && FILE_URL.test(url));
+}
 
 const VENDOR_RANK: Record<string, number> = {
   emsisoft: 30,
@@ -57,6 +68,7 @@ export function dedupeAndRank(candidates: Candidate[], verifiedAt: string): Decr
       existing.confidence = confidenceFor(existing.sources, Boolean(existing.downloadUrl));
       if (!existing.downloadUrl && candidate.downloadUrl) existing.downloadUrl = candidate.downloadUrl;
       if (!existing.howtoUrl && candidate.howtoUrl) existing.howtoUrl = candidate.howtoUrl;
+      if (!existing.summary && candidate.summary) existing.summary = candidate.summary;
       if (!existing.version && candidate.version) existing.version = candidate.version;
       if (!existing.releasedAt && candidate.releasedAt) existing.releasedAt = candidate.releasedAt;
       if (candidate.extensions.length && existing.extensions.length === 0) {
@@ -69,13 +81,16 @@ export function dedupeAndRank(candidates: Candidate[], verifiedAt: string): Decr
       id,
       family: canonicalFamily(candidate.family),
       familyKey: key,
+      familySlug: key,
       aliases: [],
       extensions: candidate.extensions,
-      tool: candidate.tool,
-      vendor: candidate.vendor,
+      tool: candidate.tool.trim().replace(/\s+/g, ' '),
+      vendor: candidate.vendor.trim(),
       url: candidate.url,
       howtoUrl: candidate.howtoUrl,
       downloadUrl: candidate.downloadUrl,
+      linkKind: isDirectFile(candidate.url) ? 'file' : 'page',
+      summary: candidate.summary,
       version: candidate.version,
       releasedAt: candidate.releasedAt,
       status: statusFor(candidate),

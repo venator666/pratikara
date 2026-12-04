@@ -45,7 +45,19 @@ for (const { adapter, fixture } of HARNESSES) {
 
 const records = dedupeAndRank(all, verifiedAt);
 
-const familyMap = new Map<string, { id: string; name: string; slug: string; toolCount: number }>();
+// Ringkasan dipakai halaman keluarga. Ambil yang paling deskriptif dari entri mana pun,
+// karena satu keluarga bisa punya beberapa alat dengan teks berbeda.
+const summaryByFamily = new Map<string, string>();
+for (const record of records) {
+  if (record.summary && !summaryByFamily.has(record.familySlug)) {
+    summaryByFamily.set(record.familySlug, record.summary);
+  }
+}
+
+const familyMap = new Map<
+  string,
+  { id: string; name: string; slug: string; toolCount: number; summary: string | null }
+>();
 for (const record of records) {
   const existing = familyMap.get(record.familyKey);
   if (existing) {
@@ -55,8 +67,9 @@ for (const record of records) {
   familyMap.set(record.familyKey, {
     id: record.familyKey,
     name: record.family,
-    slug: record.familyKey,
+    slug: record.familySlug,
     toolCount: 1,
+    summary: summaryByFamily.get(record.familySlug) ?? null,
   });
 }
 

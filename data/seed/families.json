@@ -6,1213 +6,1415 @@
       "id": "777",
       "name": "777",
       "slug": "777",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "777 Ransom"
     },
     {
       "id": "aes-ni",
       "name": "AES_NI",
       "slug": "aes-ni",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "AES_NI Ransom"
     },
     {
       "id": "agent-iih",
       "name": "Agent.iih",
       "slug": "agent-iih",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Agent.iih Ransom"
     },
     {
       "id": "akira",
       "name": "Akira",
       "slug": "akira",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Akira Ransom"
     },
     {
       "id": "al-namrood",
       "name": "Al-Namrood",
       "slug": "al-namrood",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "alcatraz",
       "name": "Alcatraz",
       "slug": "alcatraz",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Alcatraz Ransom"
     },
     {
       "id": "alpha",
       "name": "Alpha",
       "slug": "alpha",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Alpha Ransom"
     },
     {
       "id": "amnesia",
       "name": "Amnesia",
       "slug": "amnesia",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Amnesia Ransom"
     },
     {
       "id": "amnesia2",
       "name": "Amnesia2",
       "slug": "amnesia2",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Amnesia2 Ransom"
     },
     {
       "id": "annabelle",
       "name": "Annabelle",
       "slug": "annabelle",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "Annabelle Ransom"
     },
     {
       "id": "apocalypse",
       "name": "Apocalypse",
       "slug": "apocalypse",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "apocalypsevm",
       "name": "ApocalypseVM",
       "slug": "apocalypsevm",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "astralocker",
       "name": "AstraLocker",
       "slug": "astralocker",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "AstraLocker Ransom"
     },
     {
       "id": "atomsilo",
       "name": "AtomSilo",
       "slug": "atomsilo",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "AtomSilo Ransom"
     },
     {
       "id": "aura",
       "name": "Aura",
       "slug": "aura",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Aura Ransom"
     },
     {
       "id": "aurora",
       "name": "Aurora",
       "slug": "aurora",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "Aurora Ransom"
     },
     {
       "id": "autoit",
       "name": "AutoIt",
       "slug": "autoit",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "AutoIt Ransom"
     },
     {
       "id": "autolocky",
       "name": "AutoLocky",
       "slug": "autolocky",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "AutoLocky Ransom"
     },
     {
       "id": "avaddon",
       "name": "Avaddon",
       "slug": "avaddon",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "Avaddon Ransom"
     },
     {
       "id": "avest",
       "name": "Avest",
       "slug": "avest",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Avest Ransom"
     },
     {
       "id": "babuk",
       "name": "Babuk",
       "slug": "babuk",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Babuk Ransom"
     },
     {
       "id": "badblock",
       "name": "BadBlock",
       "slug": "badblock",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "BadBlock Ransom"
     },
     {
       "id": "barrax",
       "name": "BarRax",
       "slug": "barrax",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "BarRax Ransom"
     },
     {
       "id": "bart",
       "name": "Bart",
       "slug": "bart",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "Bart Ransom"
     },
     {
       "id": "bianlian",
       "name": "Bianlian",
       "slug": "bianlian",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Bianlian Ransom"
     },
     {
       "id": "bigbobross",
       "name": "BigBobRoss",
       "slug": "bigbobross",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "BigBobRoss Ransom"
     },
     {
       "id": "bitcryptor",
       "name": "Bitcryptor",
       "slug": "bitcryptor",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Bitcryptor Ransom"
     },
     {
       "id": "blackbasta",
       "name": "BlackBasta",
       "slug": "blackbasta",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "BlackBasta Ransom"
     },
     {
       "id": "btcware",
       "name": "BTCWare",
       "slug": "btcware",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "BTCWare Ransom"
     },
     {
       "id": "cerber",
       "name": "CERBER V1",
       "slug": "cerber",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "CERBER V1 Ransom"
     },
     {
       "id": "chaos",
       "name": "Chaos",
       "slug": "chaos",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Chaos Ransom"
     },
     {
       "id": "checkmail7",
       "name": "CheckMail7",
       "slug": "checkmail7",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "CheckMail7 Ransom"
     },
     {
       "id": "chernolocker",
       "name": "Chernolocker",
       "slug": "chernolocker",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Chernolocker Ransom"
     },
     {
       "id": "chimera",
       "name": "Chimera",
       "slug": "chimera",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "Chimera Ransom"
     },
     {
       "id": "coinvault",
       "name": "Coinvault",
       "slug": "coinvault",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Coinvault Ransom"
     },
     {
       "id": "cry128",
       "name": "Cry128",
       "slug": "cry128",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Cry128 Ransom"
     },
     {
       "id": "cry9",
       "name": "Cry9",
       "slug": "cry9",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Cry9 Ransom"
     },
     {
       "id": "cryakl",
       "name": "Cryakl",
       "slug": "cryakl",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Cryakl Ransom"
     },
     {
       "id": "crybola",
       "name": "Crybola",
       "slug": "crybola",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Crybola Ransom"
     },
     {
       "id": "crycryptor",
       "name": "CryCryptor",
       "slug": "crycryptor",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "CryCryptor Ransom"
     },
     {
       "id": "crypboss",
       "name": "CrypBoss",
       "slug": "crypboss",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "crypt32",
       "name": "Crypt32",
       "slug": "crypt32",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Crypt32 Ransom"
     },
     {
       "id": "crypt888",
       "name": "Crypt888",
       "slug": "crypt888",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Crypt888 Ransom"
     },
     {
       "id": "cryptinfinite",
       "name": "CryptInfinite",
       "slug": "cryptinfinite",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "cryptodefense",
       "name": "CryptoDefense",
       "slug": "cryptodefense",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "cryptokluchen",
       "name": "Cryptokluchen",
       "slug": "cryptokluchen",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Cryptokluchen Ransom"
     },
     {
       "id": "cryptomix",
       "name": "CryptoMix",
       "slug": "cryptomix",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "CryptoMix Ransom"
     },
     {
       "id": "crypton",
       "name": "CryptON",
       "slug": "crypton",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "CryptON Ransom"
     },
     {
       "id": "cryptopokemon",
       "name": "CryptoPokemon",
       "slug": "cryptopokemon",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "cryptxxx",
       "name": "CryptXXX V1",
       "slug": "cryptxxx",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "CryptXXX V1 Ransom"
     },
     {
       "id": "crysis",
       "name": "CrySIS",
       "slug": "crysis",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "CrySIS Ransom"
     },
     {
       "id": "cyborg",
       "name": "Cyborg",
       "slug": "cyborg",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Cyborg Ransom"
     },
     {
       "id": "daivol",
       "name": "Daivol",
       "slug": "daivol",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Daivol ransomware Ransom"
     },
     {
       "id": "damage",
       "name": "Damage",
       "slug": "damage",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Damage Ransom"
     },
     {
       "id": "darkside",
       "name": "Darkside",
       "slug": "darkside",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Darkside Ransom"
     },
     {
       "id": "deadbolt",
       "name": "DeadBolt",
       "slug": "deadbolt",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "democry",
       "name": "Democry",
       "slug": "democry",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Democry Ransom"
     },
     {
       "id": "derialock",
       "name": "Derialock",
       "slug": "derialock",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Derialock Ransom"
     },
     {
       "id": "dharma",
       "name": "Dharma",
       "slug": "dharma",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Dharma Ransom"
     },
     {
       "id": "diavol",
       "name": "Diavol",
       "slug": "diavol",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "djvu",
       "name": "djvu",
       "slug": "djvu",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "djvu Ransom"
     },
     {
       "id": "dmalocker",
       "name": "DMALocker",
       "slug": "dmalocker",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "dmalocker2",
       "name": "DMALocker2",
       "slug": "dmalocker2",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "donex",
       "name": "DoNex",
       "slug": "donex",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "DoNex Ransom"
     },
     {
       "id": "dragoncyber",
       "name": "DragonCyber",
       "slug": "dragoncyber",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "DragonCyber Ransom"
     },
     {
       "id": "dxxd",
       "name": "DXXD",
       "slug": "dxxd",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "DXXD Ransom"
     },
     {
       "id": "elvispresley",
       "name": "ElvisPresley",
       "slug": "elvispresley",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "ElvisPresley Ransom"
     },
     {
       "id": "encryptile",
       "name": "EncrypTile",
       "slug": "encryptile",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "EncrypTile Ransom"
     },
     {
       "id": "everbe-1-0",
       "name": "Everbe 1.0",
       "slug": "everbe-1-0",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Everbe 1.0 Ransom"
     },
     {
       "id": "fabiansomware",
       "name": "Fabiansomware",
       "slug": "fabiansomware",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "fenixlocker",
       "name": "FenixLocker",
       "slug": "fenixlocker",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "FenixLocker Ransom"
     },
     {
       "id": "fileslocker-and",
       "name": "FilesLocker v1 and v2",
       "slug": "fileslocker-and",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "FilesLocker v1 and v2 Ransom"
     },
     {
       "id": "fonix",
       "name": "FONIX",
       "slug": "fonix",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "FONIX Ransom"
     },
     {
       "id": "fortunecrypt",
       "name": "FortuneCrypt",
       "slug": "fortunecrypt",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "FortuneCrypt Ransom"
     },
     {
       "id": "funksec",
       "name": "FunkSec",
       "slug": "funksec",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "FunkSec Ransom"
     },
     {
       "id": "fury",
       "name": "Fury",
       "slug": "fury",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Fury Ransom"
     },
     {
       "id": "galacticryper",
       "name": "GalactiCryper",
       "slug": "galacticryper",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "GalactiCryper Ransom"
     },
     {
       "id": "galacticrypter",
       "name": "GalactiCrypter",
       "slug": "galacticrypter",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "gandcrab-and-up-to-versions",
       "name": "GandCrab (V1, V4 and V5 up to V5.2 versions)",
       "slug": "gandcrab-and-up-to-versions",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "GandCrab (V1, V4 and V5 up to V5.2 versions) Ransom"
     },
     {
       "id": "getcrypt",
       "name": "GetCrypt",
       "slug": "getcrypt",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "GetCrypt Ransom"
     },
     {
       "id": "globe",
       "name": "Globe",
       "slug": "globe",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Globe Ransom"
     },
     {
       "id": "globe-purge",
       "name": "Globe/Purge",
       "slug": "globe-purge",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Globe/Purge Ransom"
     },
     {
       "id": "globe2",
       "name": "Globe2",
       "slug": "globe2",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Globe2 Ransom"
     },
     {
       "id": "globe3",
       "name": "Globe3",
       "slug": "globe3",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Globe3 Ransom"
     },
     {
       "id": "globeimposter",
       "name": "GlobeImposter",
       "slug": "globeimposter",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "GlobeImposter Ransom"
     },
     {
       "id": "gogoogle",
       "name": "GoGoogle",
       "slug": "gogoogle",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "GoGoogle Ransom"
     },
     {
       "id": "gomasom",
       "name": "Gomasom",
       "slug": "gomasom",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Gomasom Ransom"
     },
     {
       "id": "hakbit",
       "name": "Hakbit",
       "slug": "hakbit",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Hakbit Ransom"
     },
     {
       "id": "harasom",
       "name": "Harasom",
       "slug": "harasom",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "hermeticransom",
       "name": "HermeticRansom",
       "slug": "hermeticransom",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "HermeticRansom Ransom"
     },
     {
       "id": "hiddentear",
       "name": "HiddenTear",
       "slug": "hiddentear",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "HiddenTear Ransom"
     },
     {
       "id": "hildacrypt",
       "name": "HildaCrypt",
       "slug": "hildacrypt",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "HildaCrypt Ransom"
     },
     {
       "id": "hive-to",
       "name": "Hive (v1 to v4)",
       "slug": "hive-to",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Hive (v1 to v4) Ransom"
     },
     {
       "id": "hkcrypt",
       "name": "HKCrypt",
       "slug": "hkcrypt",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "HKCrypt Ransom"
     },
     {
       "id": "homuwitch",
       "name": "HomuWitch",
       "slug": "homuwitch",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "HomuWitch Ransom"
     },
     {
       "id": "hydracrypt",
       "name": "HydraCrypt",
       "slug": "hydracrypt",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "iams00rry",
       "name": "Iams00rry",
       "slug": "iams00rry",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Iams00rry Ransom"
     },
     {
       "id": "ims00rry",
       "name": "Ims00rry",
       "slug": "ims00rry",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "insanecrypt",
       "name": "InsaneCrypt",
       "slug": "insanecrypt",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "InsaneCrypt Ransom"
     },
     {
       "id": "iwanttits",
       "name": "Iwanttits",
       "slug": "iwanttits",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Iwanttits Ransom"
     },
     {
       "id": "jaff",
       "name": "Jaff",
       "slug": "jaff",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Jaff Ransom"
     },
     {
       "id": "javalocker",
       "name": "JavaLocker",
       "slug": "javalocker",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "JavaLocker Ransom"
     },
     {
       "id": "jett",
       "name": "Jett",
       "slug": "jett",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Jett Ransom"
     },
     {
       "id": "jigsaw",
       "name": "Jigsaw",
       "slug": "jigsaw",
-      "toolCount": 4
+      "toolCount": 4,
+      "summary": "Jigsaw Ransom"
     },
     {
       "id": "jsworm-2-0",
       "name": "JSWorm 2.0",
       "slug": "jsworm-2-0",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "JSWorm 2.0 Ransom"
     },
     {
       "id": "jsworm-4-0",
       "name": "JSWorm 4.0",
       "slug": "jsworm-4-0",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "JSWorm 4.0 Ransom"
     },
     {
       "id": "judge",
       "name": "Judge",
       "slug": "judge",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Judge Ransom"
     },
     {
       "id": "keybtc",
       "name": "KeyBTC",
       "slug": "keybtc",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "kokokrypt",
       "name": "Kokokrypt",
       "slug": "kokokrypt",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Kokokrypt Ransom"
     },
     {
       "id": "lambdalocker",
       "name": "LambdaLocker",
       "slug": "lambdalocker",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "LambdaLocker Ransom"
     },
     {
       "id": "lamer",
       "name": "Lamer",
       "slug": "lamer",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Lamer Ransom"
     },
     {
       "id": "lechiffre",
       "name": "LeChiffre",
       "slug": "lechiffre",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "LECHIFFRE Ransom"
     },
     {
       "id": "linux-encoder-1",
       "name": "Linux.Encoder.1",
       "slug": "linux-encoder-1",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Linux.Encoder.1 Ransom"
     },
     {
       "id": "linux-encoder-3",
       "name": "Linux.Encoder.3",
       "slug": "linux-encoder-3",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Linux.Encoder.3 Ransom"
     },
     {
       "id": "lockbit-3-0",
       "name": "Lockbit 3.0",
       "slug": "lockbit-3-0",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Lockbit 3.0 Ransom"
     },
     {
       "id": "lockergoga",
       "name": "LockerGoga",
       "slug": "lockergoga",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "LockerGoga Ransom"
     },
     {
       "id": "lockfile",
       "name": "LockFile",
       "slug": "lockfile",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "LockFile Ransom"
     },
     {
       "id": "loocipher",
       "name": "Loocipher",
       "slug": "loocipher",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "Loocipher Ransom"
     },
     {
       "id": "lorenz",
       "name": "Lorenz",
       "slug": "lorenz",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Lorenz Ransom"
     },
     {
       "id": "lortok",
       "name": "Lortok",
       "slug": "lortok",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Lortok Ransom"
     },
     {
       "id": "macransom",
       "name": "MacRansom",
       "slug": "macransom",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "MacRansom Ransom"
     },
     {
       "id": "mafiaware666",
       "name": "MafiaWare666",
       "slug": "mafiaware666",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "MafiaWare666 Ransom"
     },
     {
       "id": "magniber",
       "name": "Magniber",
       "slug": "magniber",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Magniber Ransom"
     },
     {
       "id": "mapo",
       "name": "Mapo",
       "slug": "mapo",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Mapo Ransom"
     },
     {
       "id": "marlboro",
       "name": "Marlboro",
       "slug": "marlboro",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Marlboro Ransom"
     },
     {
       "id": "marsjoke-aka-polyglot",
       "name": "Marsjoke aka Polyglot",
       "slug": "marsjoke-aka-polyglot",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Marsjoke aka Polyglot Ransom"
     },
     {
       "id": "maze-sekhmet-egregor",
       "name": "Maze / Sekhmet / Egregor",
       "slug": "maze-sekhmet-egregor",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "Maze / Sekhmet / Egregor Ransom"
     },
     {
       "id": "megacortex",
       "name": "MegaCortex",
       "slug": "megacortex",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "MegaCortex Ransom"
     },
     {
       "id": "megalocker",
       "name": "MegaLocker",
       "slug": "megalocker",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "MegaLocker Ransom"
     },
     {
       "id": "merry-x-mas",
       "name": "Merry X-Mas",
       "slug": "merry-x-mas",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "Merry X-Mas Ransom"
     },
     {
       "id": "midnight-endpoint",
       "name": "Midnight / Endpoint",
       "slug": "midnight-endpoint",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Midnight / Endpoint Ransom"
     },
     {
       "id": "mira",
       "name": "Mira",
       "slug": "mira",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Mira Ransom"
     },
     {
       "id": "mircop",
       "name": "MirCop",
       "slug": "mircop",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "MirCop Ransom"
     },
     {
       "id": "mole",
       "name": "Mole",
       "slug": "mole",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Mole Ransom"
     },
     {
       "id": "mrcr",
       "name": "MRCR",
       "slug": "mrcr",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "muhstik",
       "name": "Muhstik",
       "slug": "muhstik",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Muhstik Ransom"
     },
     {
       "id": "nemty",
       "name": "Nemty",
       "slug": "nemty",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Nemty Ransom"
     },
     {
       "id": "nemucod",
       "name": "Nemucod",
       "slug": "nemucod",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "Nemucod Ransom"
     },
     {
       "id": "nemucodaes",
       "name": "NemucodAES",
       "slug": "nemucodaes",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "NemucodAES Ransom"
     },
     {
       "id": "nmoreira",
       "name": "Nmoreira",
       "slug": "nmoreira",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Nmoreira Ransom"
     },
     {
       "id": "noobcrypt",
       "name": "Noobcrypt",
       "slug": "noobcrypt",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Noobcrypt Ransom"
     },
     {
       "id": "noway",
       "name": "NoWay",
       "slug": "noway",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "NoWay Ransom"
     },
     {
       "id": "onyx2",
       "name": "Onyx2",
       "slug": "onyx2",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Onyx2 Ransom"
     },
     {
       "id": "opentoyou",
       "name": "OpenToYou",
       "slug": "opentoyou",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "ouroboros",
       "name": "Ouroboros",
       "slug": "ouroboros",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Ouroboros Ransom"
     },
     {
       "id": "ozozalocker",
       "name": "Ozozalocker",
       "slug": "ozozalocker",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Ozozalocker Ransom"
     },
     {
       "id": "paradise",
       "name": "Paradise",
       "slug": "paradise",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Paradise Ransom"
     },
     {
       "id": "pclock",
       "name": "PClock",
       "slug": "pclock",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "pewcrypt",
       "name": "Pewcrypt",
       "slug": "pewcrypt",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Pewcrypt Ransom"
     },
     {
       "id": "philadelphia",
       "name": "Philadelphia",
       "slug": "philadelphia",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Philadelphia Ransom"
     },
     {
       "id": "phobos-8base",
       "name": "Phobos / 8base",
       "slug": "phobos-8base",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Phobos / 8base Ransom"
     },
     {
       "id": "planetary",
       "name": "Planetary",
       "slug": "planetary",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Planetary Ransom"
     },
     {
       "id": "pletor",
       "name": "Pletor",
       "slug": "pletor",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Pletor Ransom"
     },
     {
       "id": "plutocrypt",
       "name": "Plutocrypt",
       "slug": "plutocrypt",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Plutocrypt Ransom"
     },
     {
       "id": "popcorn",
       "name": "Popcorn",
       "slug": "popcorn",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Popcorn Ransom"
     },
     {
       "id": "professeur",
       "name": "Professeur",
       "slug": "professeur",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Professeur Ransom"
     },
     {
       "id": "prometheus",
       "name": "Prometheus",
       "slug": "prometheus",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "Prometheus Ransom"
     },
     {
       "id": "puma",
       "name": "Puma",
       "slug": "puma",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Puma Ransom"
     },
     {
       "id": "pylocky",
       "name": "Pylocky",
       "slug": "pylocky",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "Pylocky Ransom"
     },
     {
       "id": "radamant",
       "name": "Radamant",
       "slug": "radamant",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "ragnar",
       "name": "Ragnar",
       "slug": "ragnar",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Ragnar Ransom"
     },
     {
       "id": "ragnarok",
       "name": "RAGNAROK",
       "slug": "ragnarok",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "RAGNAROK Ransom"
     },
     {
       "id": "rakhni",
       "name": "Rakhni",
       "slug": "rakhni",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Rakhni Ransom"
     },
     {
       "id": "ranhassan",
       "name": "RanHassan",
       "slug": "ranhassan",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "RanHassan Ransom"
     },
     {
       "id": "rannoh",
       "name": "Rannoh",
       "slug": "rannoh",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Rannoh Ransom"
     },
     {
       "id": "ransomwared",
       "name": "Ransomwared",
       "slug": "ransomwared",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Ransomwared Ransom"
     },
     {
       "id": "redrum",
       "name": "RedRum",
       "slug": "redrum",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "RedRum Ransom"
     },
     {
       "id": "revil-sodinokibi",
       "name": "REvil/Sodinokibi",
       "slug": "revil-sodinokibi",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "REvil/Sodinokibi Ransom"
     },
     {
       "id": "rhysida",
       "name": "Rhysida",
       "slug": "rhysida",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Rhysida Ransom"
     },
     {
       "id": "rotor",
       "name": "Rotor",
       "slug": "rotor",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Rotor Ransom"
     },
     {
       "id": "shade",
       "name": "Shade",
       "slug": "shade",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "Shade Ransom"
     },
     {
       "id": "simplelocker",
       "name": "SimpleLocker",
       "slug": "simplelocker",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "SimpleLocker Ransom"
     },
     {
       "id": "simplocker",
       "name": "Simplocker",
       "slug": "simplocker",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Simplocker Ransom"
     },
     {
       "id": "snslocker",
       "name": "SNSLocker",
       "slug": "snslocker",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "SNSLocker Ransom"
     },
     {
       "id": "solidbit",
       "name": "Solidbit",
       "slug": "solidbit",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Solidbit Ransom"
     },
     {
       "id": "spartcrypt",
       "name": "SpartCrypt",
       "slug": "spartcrypt",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "SpartCrypt Ransom"
     },
     {
       "id": "stampado",
       "name": "Stampado",
       "slug": "stampado",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "Stampado Ransom"
     },
     {
       "id": "stop-djvu",
       "name": "STOP Djvu",
       "slug": "stop-djvu",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "stop-puma",
       "name": "STOP Puma",
       "slug": "stop-puma",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "synack",
       "name": "SynAck",
       "slug": "synack",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "SynAck Ransom"
     },
     {
       "id": "syrk",
       "name": "Syrk",
       "slug": "syrk",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Syrk Ransom"
     },
     {
       "id": "targetcompany",
       "name": "TargetCompany",
       "slug": "targetcompany",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "TargetCompany Ransom"
     },
     {
       "id": "tarrak",
       "name": "Tarrak",
       "slug": "tarrak",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Tarrak ransomware Ransom"
     },
     {
       "id": "teamxrat-xpan",
       "name": "Teamxrat/Xpan",
       "slug": "teamxrat-xpan",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Teamxrat/Xpan Ransom"
     },
     {
       "id": "teslacrypt",
       "name": "TeslaCrypt V1",
       "slug": "teslacrypt",
-      "toolCount": 4
+      "toolCount": 4,
+      "summary": "TeslaCrypt V1 Ransom"
     },
     {
       "id": "thanatos",
       "name": "Thanatos",
       "slug": "thanatos",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Thanatos Ransom"
     },
     {
       "id": "thunderx",
       "name": "ThunderX",
       "slug": "thunderx",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "ThunderX Ransom"
     },
     {
       "id": "trustezeb",
       "name": "Trustezeb",
       "slug": "trustezeb",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Trustezeb Ransom"
     },
     {
       "id": "turkstatic",
       "name": "TurkStatic",
       "slug": "turkstatic",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "TurkStatic Ransom"
     },
     {
       "id": "turkstatik",
       "name": "TurkStatik",
       "slug": "turkstatik",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "vcryptor",
       "name": "VCRYPTOR",
       "slug": "vcryptor",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "VCRYPTOR Ransom"
     },
     {
       "id": "wannacryfake",
       "name": "WannaCryFake",
       "slug": "wannacryfake",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "WannaCryFake Ransom"
     },
     {
       "id": "wildfire",
       "name": "Wildfire",
       "slug": "wildfire",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "Wildfire Ransom"
     },
     {
       "id": "xdata",
       "name": "XData",
       "slug": "xdata",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "XData Ransom"
     },
     {
       "id": "xorbat",
       "name": "XORBAT",
       "slug": "xorbat",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "XORBAT Ransom"
     },
     {
       "id": "xorist",
       "name": "XORIST",
       "slug": "xorist",
-      "toolCount": 2
+      "toolCount": 2,
+      "summary": "XORIST Ransom"
     },
     {
       "id": "yashma",
       "name": "Yashma",
       "slug": "yashma",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": null
     },
     {
       "id": "yatron",
       "name": "Yatron",
       "slug": "yatron",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Yatron Ransom"
     },
     {
       "id": "zerofucks",
       "name": "ZeroFucks",
       "slug": "zerofucks",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "ZeroFucks Ransom"
     },
     {
       "id": "ziggy",
       "name": "Ziggy",
       "slug": "ziggy",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Ziggy Ransom"
     },
     {
       "id": "zorab",
       "name": "Zorab",
       "slug": "zorab",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "Zorab Ransom"
     },
     {
       "id": "zq",
       "name": "ZQ",
       "slug": "zq",
-      "toolCount": 1
+      "toolCount": 1,
+      "summary": "ZQ Ransom"
     }
   ]
 }

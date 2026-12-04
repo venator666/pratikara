@@ -26,9 +26,9 @@ test('tidak ada storage_key di data publik', () => {
 test('daftar dekriptor hanya memuat field yang diizinkan', () => {
   const doc = JSON.parse(readFileSync(join(DATA, 'decryptors.json'), 'utf8'));
   const allowed = new Set([
-    'id', 'family', 'familyKey', 'aliases', 'extensions', 'tool', 'vendor',
-    'url', 'howtoUrl', 'downloadUrl', 'version', 'releasedAt', 'status',
-    'sources', 'sourceCount', 'confidence', 'verifiedAt',
+    'id', 'family', 'familyKey', 'familySlug', 'aliases', 'extensions', 'tool', 'vendor',
+    'url', 'howtoUrl', 'downloadUrl', 'linkKind', 'summary', 'version', 'releasedAt',
+    'status', 'sources', 'sourceCount', 'confidence', 'verifiedAt',
   ]);
 
   for (const item of doc.items ?? []) {

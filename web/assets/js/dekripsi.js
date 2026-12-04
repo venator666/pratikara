@@ -1,5 +1,5 @@
 import { el, renderTable, setCount, statusNode } from './table.js';
-import { t } from './i18n.js';
+import { t, LANG } from './i18n.js';
 
 const PAGE_SIZE = 50;
 const tbody = document.querySelector('[data-rows]');
@@ -14,12 +14,22 @@ let shown = PAGE_SIZE;
 let activeStatus = 'all';
 
 const COLUMNS = [
-  { class: 'family', value: (d) => d.family },
+  {
+    class: 'family',
+    value: (d) => {
+      const segment = LANG === 'id' ? 'dekripsi' : 'en/decryptors';
+      const link = el('a', { href: `/${segment}/${d.familySlug}/` });
+      link.textContent = d.family;
+      return link;
+    },
+    html: true,
+  },
   { class: 'ext', value: (d) => (d.extensions?.length ? d.extensions.join(' ') : t('dekripsi.tanpaEkstensi')) },
   { value: (d) => d.tool },
   { value: (d) => d.vendor },
   { value: (d) => statusNode(d.status ?? 'none'), html: true },
 ];
+
 
 function matches(item, query) {
   if (!query) return true;

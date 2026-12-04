@@ -7,10 +7,11 @@ Nama `pratikara` berasal dari bahasa Sansekerta, *pratīkāra*, yang berarti pen
 
 ## Yang berjalan sekarang
 
-Situs statis dalam dua bahasa, 18 halaman, dengan 233 dekriptor dari 202 keluarga ransomware,
-hasil pengambilan dari No More Ransom dan Emsisoft. Data diambil sekali, diparse, dideduplikasi,
-lalu diekspor sebagai JSON. Situs membaca JSON itu langsung dari CDN. Tidak ada basis data yang
-dipanggil saat pengunjung membuka halaman.
+Situs statis dalam dua bahasa, 220 halaman: 18 halaman prosa (9 per bahasa) dan 202 halaman
+keluarga ransomware. Total 233 dekriptor dari 202 keluarga, hasil pengambilan dari
+No More Ransom dan Emsisoft. Data diambil sekali, diparse, dideduplikasi, lalu diekspor
+sebagai JSON. Situs membaca JSON itu langsung dari CDN. Tidak ada basis data yang dipanggil
+saat pengunjung membuka halaman.
 
 ```
 sumber publik  ->  adapter  ->  dedupe + normalisasi  ->  data/seed/*.json
@@ -27,7 +28,7 @@ sumber publik  ->  adapter  ->  dedupe + normalisasi  ->  data/seed/*.json
 npm install
 npm run build      # web/ + data/seed -> public/
 npm run dev        # http://localhost:4321
-npm test           # 49 test: kontras, copy, i18n, arsitektur, adapter, guard ekspor
+npm test           # 62 test: kontras, copy, i18n, keluarga, arsitektur, adapter, guard ekspor
 ```
 
 Data diambil ulang dari sumber:
@@ -41,13 +42,33 @@ npm run build
 
 ## URL
 
-| Bahasa | Beranda | Direktori |
+| Halaman | Bahasa Indonesia | English |
 |---|---|---|
-| `id` (default, di akar) | `/` | `/dekripsi/` |
-| `en` | `/en/` | `/en/decryptors/` |
+| Beranda | `/` | `/en/` |
+| Direktori | `/dekripsi/` | `/en/decryptors/` |
+| **Keluarga** | `/dekripsi/777/` | **sama, label ditukar di tempat** |
+
+Halaman keluarga sengaja **satu berkas untuk dua bahasa**, karena isinya nama diri dan angka
+yang tidak berubah. Halaman prosa tetap dipisah karena kalimatnya memang berbeda.
+Alasannya di `docs/ADR/008-halaman-keluarga.md`.
 
 Tidak ada `.html` di URL. Setiap halaman ditulis sebagai `<slug>/index.html`, jadi directory
 index yang bekerja, bukan aturan rewrite host. Alasannya di `docs/ADR/006-url-tanpa-html.md`.
+
+## Halaman keluarga
+
+`/dekripsi/777/` menampilkan semua alat untuk satu keluarga: tombol unduh atau tautan
+halaman vendor, panduan, versi, tanggal rilis, ekstensi terkait, keyakinan, dan sumber.
+
+Label tombol mengikuti kenyataan tautan. `linkKind` dihitung saat build:
+
+| `linkKind` | Arti | Label |
+|---|---|---|
+| `file` | URL menunjuk `.exe`/`.zip` langsung (92 entri) | Unduh alat |
+| `page` | URL halaman vendor (141 entri) | Buka halaman vendor |
+
+Tabel direktori menautkan ke halaman ini, jadi nama keluarga di tabel bisa diklik.
+
 
 ## Menambah bahasa
 

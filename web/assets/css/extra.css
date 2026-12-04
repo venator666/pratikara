@@ -117,3 +117,81 @@ details > div {
     margin-block-start: var(--space-2);
   }
 }
+
+
+/* Label dua bahasa pada halaman netral. Hanya satu yang tampil, dipilih dari
+   data-lang di <html>, jadi tidak ada teks yang perlu ditukar oleh JavaScript. */
+html[data-lang='en'] .l-id { display: none; }
+html:not([data-lang='en']) .l-en { display: none; }
+
+.tool-card {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: var(--space-5);
+  margin-block-end: var(--space-4);
+}
+
+.tool-card h2 {
+  font-size: var(--step-1);
+  margin-block-end: var(--space-4);
+}
+
+.tool-vendor {
+  display: block;
+  font-size: var(--step--1);
+  font-weight: 500;
+  color: var(--muted);
+  margin-block-start: var(--space-1);
+}
+
+.meta-list {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-5);
+}
+
+.meta-row {
+  display: grid;
+  grid-template-columns: minmax(9rem, 14rem) 1fr;
+  gap: var(--space-4);
+  font-size: var(--step--1);
+}
+
+.meta-row dt {
+  color: var(--muted);
+}
+
+.meta-row dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.meta-row code {
+  font-family: var(--mono);
+  font-size: 0.9em;
+  padding: 0.1em 0.35em;
+  border: 1px solid var(--line);
+}
+
+.tool-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--step--1);
+  color: var(--muted);
+  margin-block-end: var(--space-3);
+}
+
+@media (max-width: 40rem) {
+  .meta-row {
+    grid-template-columns: 1fr;
+    gap: var(--space-1);
+  }
+}

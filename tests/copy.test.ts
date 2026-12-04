@@ -60,12 +60,16 @@ test('ada halaman HTML untuk diperiksa', () => {
   assert.ok(pages.length >= 10, `hanya ${pages.length} halaman di ${PUBLIC}`);
 });
 
-test('setiap bahasa punya set halaman yang lengkap', () => {
-  const expected = readdirSync(join('web', 'pages')).filter((f) => f !== '404.html').length;
+test('setiap bahasa punya set halaman prosa yang lengkap', () => {
+  const prose = readdirSync(join('web', 'pages'))
+    .filter((f) => f !== '404.html' && f !== 'keluarga.html').length;
 
   for (const code of routes.languages) {
-    const forLang = pageFiles.filter((p) => expectedLang(p) === code);
-    assert.equal(forLang.length, expected, `${code}: ${forLang.length} halaman, diharapkan ${expected}`);
+    // Halaman keluarga tidak digandakan per bahasa, jadi tidak dihitung di sini.
+    const forLang = pageFiles.filter(
+      (p) => expectedLang(p) === code && !/^dekripsi[\\/][^\\/]+[\\/]index\.html$/.test(p.slice(PUBLIC.length + 1)),
+    );
+    assert.equal(forLang.length, prose, `${code}: ${forLang.length} halaman, diharapkan ${prose}`);
   }
 });
 
@@ -107,13 +111,27 @@ test('setiap halaman punya lang, title, description, dan satu h1', () => {
   }
 });
 
-test('setiap halaman menyebut hreflang untuk semua bahasa', () => {
-  for (const page of pages) {
+test('setiap halaman prosa menyebut hreflang untuk semua bahasa', () => {
+  const prosePages = pages.filter(
+    (p) => !/^dekripsi[\\/][^\\/]+[\\/]index\.html$/.test(p.path.slice(PUBLIC.length + 1)),
+  );
+
+  for (const page of prosePages) {
     for (const code of routes.languages) {
       const re = new RegExp(`<link rel="alternate" hreflang="${code}" href="[^"]+"`);
       assert.match(page.text, re, `${page.path}: hreflang ${code} hilang`);
     }
     assert.match(page.text, /hreflang="x-default"/, `${page.path}: x-default hilang`);
+  }
+});
+
+test('halaman netral tidak mengklaim hreflang yang tidak ada', () => {
+  const neutral = pages.filter((p) => p.text.includes('data-lang-mode="neutral"'));
+  assert.ok(neutral.length > 0, 'tidak ada halaman netral sama sekali');
+
+  for (const page of neutral) {
+    assert.doesNotMatch(page.text, /hreflang=/, `${page.path}: hreflang pada halaman netral`);
+    assert.doesNotMatch(page.text, /\{\{t:/, `${page.path}: placeholder i18n tersisa`);
   }
 });
 
