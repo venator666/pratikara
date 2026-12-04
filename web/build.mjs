@@ -8,6 +8,13 @@ const PUBLIC = join(ROOT, 'public');
 const SEED = join(ROOT, 'data', 'seed');
 const SITE = (process.env.SITE_URL ?? 'http://localhost:4321').replace(/\/$/, '');
 
+if (!process.env.SITE_URL) {
+  console.warn(
+    '[site] SITE_URL tidak diset, sitemap dan hreflang memakai http://localhost:4321.\n' +
+      '       Set SITE_URL=https://domain-kamu sebelum deploy ke produksi.',
+  );
+}
+
 const SEED_FILES = ['decryptors.json', 'families.json', 'signatures.json'];
 const CSS = ['tokens.css', 'base.css', 'layout.css', 'components.css', 'table.css', 'extra.css'];
 
@@ -53,11 +60,20 @@ const flatCatalogs = Object.fromEntries(
 );
 
 // Slug halaman = kunci pada "paths". Bahasa default dilayani dari akar situs.
+// Slug yang tidak dikenal harus berhenti di sini, bukan diam-diam jadi "/": kesalahan
+// seperti itu menghasilkan hreflang dan sitemap yang menunjuk beranda untuk 202 halaman.
 function pageUrl(code, slug) {
   const cat = catalogs[code];
-  const segment = cat.paths[slug];
-  const parts = [code === routes.default ? '' : code, segment].filter(Boolean);
+  if (!Object.hasOwn(cat.paths, slug)) {
+    throw new Error(`[${code}] tidak ada path untuk "${slug}"`);
+  }
+  const parts = [code === routes.default ? '' : code, cat.paths[slug]].filter(Boolean);
   return `/${parts.join('/')}${parts.length ? '/' : ''}`;
+}
+
+// Halaman keluarga hanya punya satu alamat, dipakai kedua bahasa.
+function familyUrl(slug) {
+  return `/${catalogs[routes.default].paths.dekripsi}/${slug}/`;
 }
 
 function translate(template, code) {
@@ -173,8 +189,14 @@ const SKIP_LINK = {
   en: 'Skip to content',
 };
 
+// Nama berkas di web/pages/ tidak selalu sama dengan kunci rute di paths.
+const PAGE_KEY = {
+  'index.html': 'beranda',
+  '404.html': 'tidak-ditemukan',
+};
+
 function pageFileKey(file) {
-  return basename(file, '.html');
+  return PAGE_KEY[file] ?? basename(file, '.html');
 }
 
 function outputPath(code, slug) {
@@ -421,7 +443,7 @@ for (const family of families.items ?? []) {
   builtFiles.push({
     code: routes.default,
     pageKey: 'keluarga',
-    url: `/${catalogs[routes.default].paths.dekripsi}/${family.slug}/`,
+    url: familyUrl(family.slug),
   });
   familyPageCount += 1;
 }
@@ -438,7 +460,7 @@ for (const file of pages) {
     const descMatch = html.match(/<!--\s*description:\s*(.+?)\s*-->/);
     html = html.replace(/<!--[\s\S]*?-->/g, '');
 
-    const pageKey = slug === '404' ? 'tidak-ditemukan' : slug;
+    const pageKey = pageFileKey(file);
     const scripts = (PAGE_SCRIPTS[pageKey] ?? [])
       .map((src) => `<script src="${assetMap.get(src) ?? src}" type="module" defer></script>`);
 
@@ -507,8 +529,17 @@ writeFileSync(join(PUBLIC, '404.html'), notFound ?? '');
 const urls = builtFiles
   .filter((p) => p.pageKey !== 'tidak-ditemukan')
   .map((p) => {
+    // Halaman keluarga punya satu alamat untuk dua bahasa. Menuliskan hreflang di sini
+    // akan mengklaim pasangan yang tidak ada, jadi bloknya tanpa xhtml:link.
+    if (p.pageKey === 'keluarga') {
+      return `  <url>\n    <loc>${SITE}${p.url}</loc>\n    <lastmod>${updated}</lastmod>\n  </url>`;
+    }
+
     const links = routes.languages
       .map((code) => `    <xhtml:link rel="alternate" hreflang="${code}" href="${SITE}${pageUrl(code, p.pageKey)}"/>`)
+      .concat(
+        `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${pageUrl(routes.default, p.pageKey)}"/>`,
+      )
       .join('\n');
     return `  <url>\n    <loc>${SITE}${p.url}</loc>\n    <lastmod>${updated}</lastmod>\n${links}\n  </url>`;
   })

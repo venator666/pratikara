@@ -60,14 +60,22 @@ index yang bekerja, bukan aturan rewrite host. Alasannya di `docs/ADR/006-url-ta
 `/dekripsi/777/` menampilkan semua alat untuk satu keluarga: tombol unduh atau tautan
 halaman vendor, panduan, versi, tanggal rilis, ekstensi terkait, keyakinan, dan sumber.
 
-Label tombol mengikuti kenyataan tautan. `linkKind` dihitung saat build:
+Label tombol dan status memakai ukuran yang sama: apakah tautannya menunjuk berkas langsung.
 
-| `linkKind` | Arti | Label |
-|---|---|---|
-| `file` | URL menunjuk `.exe`/`.zip` langsung (92 entri) | Unduh alat |
-| `page` | URL halaman vendor (141 entri) | Buka halaman vendor |
+| `linkKind` | Arti | Label tombol | `status` |
+|---|---|---|---|
+| `file` | URL menunjuk `.exe`/`.zip`/`.7z` langsung (92 entri) | Unduh alat | `available` |
+| `page` | URL halaman vendor (141 entri) | Buka halaman vendor | `partial` |
+
+`status` **bukan** penilaian mutu. Artinya hanya "bisa diunduh langsung" versus "harus lewat
+halaman vendor". Dulu `statusFor` memeriksa `vendor !== 'unknown'`, dan karena semua 233 entri
+punya vendor dikenal, seluruh dataset berstatus `available`. Akibatnya ketiga chip filter di
+`/dekripsi/` tidak menyaring apa pun. Sekarang chip itu berfungsi: 92 tersedia, 141 sebagian.
 
 Tabel direktori menautkan ke halaman ini, jadi nama keluarga di tabel bisa diklik.
+Tautan selalu menuju `/dekripsi/<slug>/`, **bukan** `/en/decryptors/<slug>/`, karena halaman
+keluarga hanya punya satu alamat untuk dua bahasa.
+
 
 
 ## Menambah bahasa

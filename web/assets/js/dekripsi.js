@@ -1,5 +1,5 @@
 import { el, renderTable, setCount, statusNode } from './table.js';
-import { t, LANG } from './i18n.js';
+import { t } from './i18n.js';
 
 const PAGE_SIZE = 50;
 const tbody = document.querySelector('[data-rows]');
@@ -17,8 +17,9 @@ const COLUMNS = [
   {
     class: 'family',
     value: (d) => {
-      const segment = LANG === 'id' ? 'dekripsi' : 'en/decryptors';
-      const link = el('a', { href: `/${segment}/${d.familySlug}/` });
+      // Halaman keluarga hanya punya satu alamat untuk dua bahasa, bukan /en/decryptors/.
+      // Bahasa dipilih di halaman itu sendiri lewat label dua bahasa.
+      const link = el('a', { href: `/dekripsi/${d.familySlug}/` });
       link.textContent = d.family;
       return link;
     },

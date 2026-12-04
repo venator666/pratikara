@@ -18,7 +18,7 @@
       "summary": null,
       "version": "1.0.0.29",
       "releasedAt": "2016-05-17",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -42,7 +42,7 @@
       "summary": null,
       "version": "1.0.0.51",
       "releasedAt": "2016-09-28",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -66,7 +66,7 @@
       "summary": "Amnesia Ransom",
       "version": "1.0.0.33",
       "releasedAt": "2017-05-06",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -91,7 +91,7 @@
       "summary": "Amnesia2 Ransom",
       "version": "1.0.0.54",
       "releasedAt": "2017-05-30",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -116,7 +116,7 @@
       "summary": null,
       "version": "1.0.0.24",
       "releasedAt": "2016-06-12",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -140,7 +140,7 @@
       "summary": null,
       "version": "1.0.0.34",
       "releasedAt": "2016-06-18",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -164,7 +164,7 @@
       "summary": "AstraLocker Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2022-07-07",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -189,7 +189,7 @@
       "summary": "Aurora Ransom",
       "version": "1.0.0.10",
       "releasedAt": "2019-04-01",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -214,7 +214,7 @@
       "summary": null,
       "version": "1.0.0.11",
       "releasedAt": "2016-04-16",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -238,7 +238,7 @@
       "summary": null,
       "version": "2.1.0.0",
       "releasedAt": "2021-06-11",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -262,7 +262,7 @@
       "summary": "Avest Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2019-09-26",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -287,7 +287,7 @@
       "summary": null,
       "version": "1.0.0.174",
       "releasedAt": "2016-05-28",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -311,7 +311,7 @@
       "summary": "BigBobRoss Ransom",
       "version": "1.0.0.6",
       "releasedAt": "2019-03-09",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -336,7 +336,7 @@
       "summary": "CheckMail7 Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2020-08-06",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -361,7 +361,7 @@
       "summary": "Chernolocker Ransom",
       "version": "1.0.0.4",
       "releasedAt": "2019-12-20",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -386,7 +386,7 @@
       "summary": "Cry128 Ransom",
       "version": "1.0.0.54",
       "releasedAt": "2017-05-02",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -411,7 +411,7 @@
       "summary": "Cry9 Ransom",
       "version": "1.0.0.41",
       "releasedAt": "2017-04-06",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -436,7 +436,7 @@
       "summary": null,
       "version": "1.0.0.164",
       "releasedAt": "2016-01-30",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -460,7 +460,7 @@
       "summary": "Crypt32 Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2020-09-14",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -485,7 +485,7 @@
       "summary": null,
       "version": "1.0.0.149",
       "releasedAt": "2015-11-22",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -509,7 +509,7 @@
       "summary": null,
       "version": "1.0.0.97",
       "releasedAt": "2014-04-02",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -533,7 +533,7 @@
       "summary": "CryptON Ransom",
       "version": "1.0.0.41",
       "releasedAt": "2017-03-07",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -558,7 +558,7 @@
       "summary": null,
       "version": "1.0.0.0",
       "releasedAt": "2019-04-11",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -582,7 +582,7 @@
       "summary": "Cyborg Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2020-09-14",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -607,7 +607,7 @@
       "summary": "Daivol ransomware Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -631,7 +631,7 @@
       "summary": "Damage Ransom",
       "version": "1.0.0.12",
       "releasedAt": "2017-03-11",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -656,7 +656,7 @@
       "summary": null,
       "version": "1.0.0.0",
       "releasedAt": "2022-01-28",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -680,7 +680,7 @@
       "summary": null,
       "version": "1.0.0.0",
       "releasedAt": "2022-02-28",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -704,7 +704,7 @@
       "summary": "djvu Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -728,7 +728,7 @@
       "summary": null,
       "version": "1.0.0.115",
       "releasedAt": "2016-02-06",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -752,7 +752,7 @@
       "summary": null,
       "version": "1.0.0.187",
       "releasedAt": "2016-02-18",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -776,7 +776,7 @@
       "summary": "DragonCyber Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -800,7 +800,7 @@
       "summary": "ElvisPresley Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -824,7 +824,7 @@
       "summary": null,
       "version": "1.0.0.31",
       "releasedAt": "2016-09-16",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -848,7 +848,7 @@
       "summary": "FenixLocker Ransom",
       "version": "1.0.0.13",
       "releasedAt": "2016-09-18",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -873,7 +873,7 @@
       "summary": "GalactiCryper Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -897,7 +897,7 @@
       "summary": null,
       "version": "1.0.0.0",
       "releasedAt": "2019-10-03",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -921,7 +921,7 @@
       "summary": "GetCrypt Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2019-05-22",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -946,7 +946,7 @@
       "summary": "Globe Ransom",
       "version": "1.0.0.11",
       "releasedAt": "2016-10-01",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -971,7 +971,7 @@
       "summary": "Globe2 Ransom",
       "version": "1.0.0.18",
       "releasedAt": "2016-10-08",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -996,7 +996,7 @@
       "summary": "Globe3 Ransom",
       "version": "1.0.0.22",
       "releasedAt": "2017-01-04",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1021,7 +1021,7 @@
       "summary": "GlobeImposter Ransom",
       "version": "1.0.0.35",
       "releasedAt": "2016-12-23",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1046,7 +1046,7 @@
       "summary": "Gomasom Ransom",
       "version": "1.0.0.172",
       "releasedAt": "2016-01-25",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1071,7 +1071,7 @@
       "summary": "Hakbit Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2019-11-21",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1096,7 +1096,7 @@
       "summary": null,
       "version": "2.1.0.72",
       "releasedAt": "2013-08-18",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -1120,7 +1120,7 @@
       "summary": "HildaCrypt Ransom",
       "version": "1.0.0.1",
       "releasedAt": "2019-10-05",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1145,7 +1145,7 @@
       "summary": "HKCrypt Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2019-03-25",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1170,7 +1170,7 @@
       "summary": null,
       "version": "1.0.0.175",
       "releasedAt": "2016-02-12",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -1194,7 +1194,7 @@
       "summary": "Iams00rry Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -1218,7 +1218,7 @@
       "summary": null,
       "version": "1.0.0.0",
       "releasedAt": "2019-07-12",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -1242,7 +1242,7 @@
       "summary": "Iwanttits Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -1266,7 +1266,7 @@
       "summary": "JavaLocker Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2020-05-21",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1291,7 +1291,7 @@
       "summary": "Jigsaw Ransom",
       "version": "1.1.0.0",
       "releasedAt": "2019-11-18",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1316,7 +1316,7 @@
       "summary": "JSWorm 2.0 Ransom",
       "version": "1.0.0.3",
       "releasedAt": "2019-05-20",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1341,7 +1341,7 @@
       "summary": "JSWorm 4.0 Ransom",
       "version": "1.0.0.1",
       "releasedAt": "2019-08-08",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1366,7 +1366,7 @@
       "summary": null,
       "version": "1.0.0.112",
       "releasedAt": "2016-01-24",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -1390,7 +1390,7 @@
       "summary": "Kokokrypt Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2020-04-13",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1415,7 +1415,7 @@
       "summary": null,
       "version": "1.0.0.173",
       "releasedAt": "2016-01-25",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -1439,7 +1439,7 @@
       "summary": "Loocipher Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2019-07-22",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1464,7 +1464,7 @@
       "summary": "Marlboro Ransom",
       "version": "1.0.0.116",
       "releasedAt": "2017-01-12",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1489,7 +1489,7 @@
       "summary": "Maze / Sekhmet / Egregor Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2022-02-09",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1514,7 +1514,7 @@
       "summary": "MegaLocker Ransom",
       "version": "1.0.0.2",
       "releasedAt": "2019-05-02",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1539,7 +1539,7 @@
       "summary": "Merry X-Mas Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -1563,7 +1563,7 @@
       "summary": null,
       "version": "1.0.0.61",
       "releasedAt": "2017-01-12",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -1587,7 +1587,7 @@
       "summary": "Muhstik Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2019-10-07",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1612,7 +1612,7 @@
       "summary": "Nemucod Ransom",
       "version": "1.0.0.26",
       "releasedAt": "2016-03-22",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1637,7 +1637,7 @@
       "summary": "NemucodAES Ransom",
       "version": "1.0.0.80",
       "releasedAt": "2017-07-13",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1662,7 +1662,7 @@
       "summary": "Nmoreira Ransom",
       "version": "1.0.0.15",
       "releasedAt": "2016-11-29",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1687,7 +1687,7 @@
       "summary": "NoWay Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2021-12-28",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1712,7 +1712,7 @@
       "summary": null,
       "version": "1.0.0.34",
       "releasedAt": "2016-12-30",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -1736,7 +1736,7 @@
       "summary": "Ozozalocker Ransom",
       "version": "1.0.0.30",
       "releasedAt": "2016-11-23",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1761,7 +1761,7 @@
       "summary": "Paradise Ransom",
       "version": "1.0.0.2",
       "releasedAt": "2019-10-30",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1786,7 +1786,7 @@
       "summary": null,
       "version": "1.0.0.109",
       "releasedAt": "2015-04-29",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -1810,7 +1810,7 @@
       "summary": "Pewcrypt Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2019-03-19",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1835,7 +1835,7 @@
       "summary": "Philadelphia Ransom",
       "version": "1.0.0.17",
       "releasedAt": "2016-09-10",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1860,7 +1860,7 @@
       "summary": "Planetary Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2019-04-04",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1885,7 +1885,7 @@
       "summary": "Professeur Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -1909,7 +1909,7 @@
       "summary": "Puma Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -1933,7 +1933,7 @@
       "summary": null,
       "version": "1.0.0.167",
       "releasedAt": "2016-01-02",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -1957,7 +1957,7 @@
       "summary": "RAGNAROK Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2021-08-27",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -1982,7 +1982,7 @@
       "summary": "Ransomwared Ransom",
       "version": "1.0.0.1",
       "releasedAt": "2020-02-05",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -2007,7 +2007,7 @@
       "summary": "RedRum Ransom",
       "version": "1.1.0.0",
       "releasedAt": "2020-06-04",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -2032,7 +2032,7 @@
       "summary": "SpartCrypt Ransom",
       "version": "1.0.0.1",
       "releasedAt": "2020-07-07",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -2057,7 +2057,7 @@
       "summary": "Stampado Ransom",
       "version": "1.0.0.205",
       "releasedAt": "2016-07-22",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -2082,7 +2082,7 @@
       "summary": null,
       "version": "1.0.0.5",
       "releasedAt": "2019-10-18",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -2106,7 +2106,7 @@
       "summary": null,
       "version": "1.0.0.0",
       "releasedAt": "2019-10-18",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -2130,7 +2130,7 @@
       "summary": "SynAck Ransom",
       "version": "1.1.0.0",
       "releasedAt": "2021-08-19",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -2155,7 +2155,7 @@
       "summary": "Syrk Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2019-08-26",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -2180,7 +2180,7 @@
       "summary": "TurkStatic Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -2204,7 +2204,7 @@
       "summary": null,
       "version": "1.0.0.1",
       "releasedAt": "2019-11-22",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -2228,7 +2228,7 @@
       "summary": "WannaCryFake Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2019-09-25",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -2253,7 +2253,7 @@
       "summary": "XORIST Ransom",
       "version": "1.0.0.33",
       "releasedAt": "2016-05-17",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -2278,7 +2278,7 @@
       "summary": null,
       "version": "1.0.0.0",
       "releasedAt": "2022-07-07",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "emsisoft"
       ],
@@ -2302,7 +2302,7 @@
       "summary": "ZeroFucks Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2019-07-18",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -2327,7 +2327,7 @@
       "summary": "Ziggy Ransom",
       "version": "2.0.0.0",
       "releasedAt": "2021-02-07",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -2352,7 +2352,7 @@
       "summary": "Zorab Ransom",
       "version": "1.0.0.0",
       "releasedAt": "2020-06-08",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -2377,7 +2377,7 @@
       "summary": "ZQ Ransom",
       "version": "1.0.0.2",
       "releasedAt": "2019-05-01",
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom",
         "emsisoft"
@@ -2402,7 +2402,7 @@
       "summary": "777 Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -2546,7 +2546,7 @@
       "summary": "AutoLocky Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -2618,7 +2618,7 @@
       "summary": "BadBlock Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -2762,7 +2762,7 @@
       "summary": "CERBER V1 Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -2786,7 +2786,7 @@
       "summary": "Chimera Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -2858,7 +2858,7 @@
       "summary": "CryptXXX V1 Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -2882,7 +2882,7 @@
       "summary": "CrySIS Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -2930,7 +2930,7 @@
       "summary": "DXXD Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3050,7 +3050,7 @@
       "summary": "Globe/Purge Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3170,7 +3170,7 @@
       "summary": "Jigsaw Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3218,7 +3218,7 @@
       "summary": "LECHIFFRE Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3434,7 +3434,7 @@
       "summary": "MirCop Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3458,7 +3458,7 @@
       "summary": "Nemucod Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3626,7 +3626,7 @@
       "summary": "SNSLocker Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3650,7 +3650,7 @@
       "summary": "Stampado Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3722,7 +3722,7 @@
       "summary": "Teamxrat/Xpan Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3746,7 +3746,7 @@
       "summary": "TeslaCrypt V1 Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3770,7 +3770,7 @@
       "summary": "XORBAT Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3794,7 +3794,7 @@
       "summary": "XORIST Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3818,7 +3818,7 @@
       "summary": "Alpha Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3842,7 +3842,7 @@
       "summary": "Annabelle Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3866,7 +3866,7 @@
       "summary": "Aurora Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3890,7 +3890,7 @@
       "summary": "Derialock Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3914,7 +3914,7 @@
       "summary": "Everbe 1.0 Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3938,7 +3938,7 @@
       "summary": "FilesLocker v1 and v2 Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3962,7 +3962,7 @@
       "summary": "HiddenTear Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -3986,7 +3986,7 @@
       "summary": "InsaneCrypt Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -4010,7 +4010,7 @@
       "summary": "Jigsaw Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -4322,7 +4322,7 @@
       "summary": "CryCryptor Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -4562,7 +4562,7 @@
       "summary": "Hive (v1 to v4) Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -4730,7 +4730,7 @@
       "summary": "Loocipher Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -4802,7 +4802,7 @@
       "summary": "Magniber Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -5090,7 +5090,7 @@
       "summary": "Popcorn Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -5138,7 +5138,7 @@
       "summary": "Pylocky Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -5162,7 +5162,7 @@
       "summary": "Pylocky Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -5186,7 +5186,7 @@
       "summary": "Ragnar Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -5282,7 +5282,7 @@
       "summary": "Shade Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -5306,7 +5306,7 @@
       "summary": "Shade Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -5330,7 +5330,7 @@
       "summary": "SimpleLocker Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -5354,7 +5354,7 @@
       "summary": "Simplocker Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -5402,7 +5402,7 @@
       "summary": "TeslaCrypt V1 Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -5450,7 +5450,7 @@
       "summary": "TeslaCrypt V3 Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -5474,7 +5474,7 @@
       "summary": "Thanatos Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],
@@ -5594,7 +5594,7 @@
       "summary": "Wildfire Ransom",
       "version": null,
       "releasedAt": null,
-      "status": "available",
+      "status": "partial",
       "sources": [
         "nomoreransom"
       ],

@@ -45,8 +45,27 @@ bahasa default, bukan halaman kosong.
 - Setiap tautan internal di halaman keluarga diberi `data-route`, lalu `lang.js` menulis
   ulang `href` sesuai pilihan bahasa. Tanpa itu, memilih English lalu mengklik menu akan
   mendarat di halaman Indonesia. Dijaga `tests/keluarga.test.ts`.
+- Sitemap sengaja **tidak** menulis `xhtml:link` untuk 202 halaman ini, karena tidak ada
+  pasangan bahasa yang bisa ditunjuk. Halaman prosa tetap punya blok hreflang lengkap.
 - Kalau nanti terbukti merugikan SEO, membaliknya murah: satu baris di `routes.json`.
   Tidak ada kode yang perlu ditulis ulang.
+
+## Tiga jebakan yang ditemukan saat implementasi
+
+**`pageUrl()` memakai fallback diam-diam.** Fungsi itu membaca `paths[slug]`; untuk slug
+`keluarga` hasilnya `undefined`, lalu dirangkai menjadi `/`. Akibatnya 202 blok sitemap
+mengklaim beranda sebagai versi Inggrisnya. Sekarang fungsi itu `throw` untuk slug tak dikenal.
+Satu `throw` langsung membongkar jebakan ketiga di bawah.
+
+**Nama berkas ≠ kunci rute.** `web/pages/index.html` harus dipetakan ke kunci `beranda`, bukan
+`index`. Sebelumnya ini "bekerja" hanya karena `undefined` menghasilkan `/` — kebetulan yang
+benar. Sesudah `throw` dipasang, build langsung gagal dan memaksa pemetaan eksplisit
+(`PAGE_KEY`).
+
+**Tabel direktori menautkan alamat yang tidak ada.** Di `/en/decryptors/`, tautan keluarga
+sempat dibentuk sebagai `/en/decryptors/<slug>/`, dan alamat itu tidak pernah dibuat — 404
+untuk setiap klik dari pembaca berbahasa Inggris. Sekarang selalu `/dekripsi/<slug>/`.
+
 
 ## Yang ditolak
 

@@ -43,9 +43,15 @@ const VENDOR_RANK: Record<string, number> = {
   'bleeping computer': 10,
 };
 
+// Status harus mencerminkan apa yang benar-benar didapat pembaca. Versi sebelumnya
+// memeriksa vendor !== 'unknown', dan karena semua entri punya vendor dikenal, hasilnya
+// selalu 'available' — ketiga chip filter tidak pernah menyaring apa pun.
+// Sekarang: unduhan langsung = tersedia, hanya halaman vendor = sebagian, tanpa URL = belum ada.
 export function statusFor(candidate: Candidate): TriageStatus {
   if (!candidate.url) return 'none';
-  if (candidate.downloadUrl || candidate.vendor.toLowerCase() !== 'unknown') return 'available';
+  // Hanya tautan berkas langsung yang dihitung "tersedia". downloadUrl sering menunjuk
+  // halaman unduh vendor, bukan berkas, jadi tidak cukup untuk menyebutnya tersedia.
+  if (isDirectFile(candidate.url) || isDirectFile(candidate.downloadUrl)) return 'available';
   return 'partial';
 }
 
