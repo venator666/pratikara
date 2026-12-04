@@ -3,40 +3,72 @@
 ## Ringkas
 
 Fase 1 tidak butuh basis data, tidak butuh server, tidak butuh akun berbayar. Situs adalah
-folder `public/` hasil `npm run build`. Host mana pun yang bisa menyajikan file statis bisa
+folder `public/` hasil `node web/build.mjs`. Host mana pun yang bisa menyajikan file statis bisa
 menjalankannya.
 
 | Tahap | Yang dipakai | Biaya |
 |---|---|---|
-| Sekarang | Cloudflare Pages, subdomain `*.pages.dev` | Rp0 |
-| Nanti | Domain sendiri + tetap Cloudflare Pages | harga domain saja |
-| Alternatif | Shared hosting cPanel atau VPS | sesuai penyedia |
+| Sekarang | Vercel Hobby, subdomain `*.vercel.app` | Rp0 |
+| Alternatif | Cloudflare Pages (bandwidth tak dihitung) | Rp0 |
+| Nanti | Domain sendiri, tetap di host yang sama | harga domain saja |
 
-## Bagian 1: Deploy gratis sekarang
+## Bagian 0: Vercel
 
-### 1.1 Siapkan repositori
+Konfigurasi sudah ada di `vercel.json`, jadi dashboard tidak perlu diisi manual.
+
+| Field | Nilai |
+|---|---|
+| Framework preset | Other, atau biarkan terdeteksi (`framework: null` di `vercel.json`) |
+| Build command | `node web/build.mjs` (dari `vercel.json`) |
+| Output directory | `public` (dari `vercel.json`) |
+| Install command | `npm install` (default) |
+| Node.js version | `22.x` (dari `engines.node` di `package.json`) |
+
+### Mengapa `trailingSlash` sengaja tidak di-set
+
+Skema resmi Vercel: `false` akan membalas `308` dan mengalihkan `/dekripsi/777/` ke
+`/dekripsi/777`. Nilai `undefined` (default) melayani kedua bentuk tanpa pengalihan.
+
+Semua tautan internal situs memakai garis miring akhir. Default berarti nol pengalihan dan nol
+risiko. Jangan diubah tanpa alasan.
+
+### Header keamanan
+
+`public/_headers` adalah format Cloudflare, tidak dibaca Vercel. Karena itu header yang sama
+ditulis ulang di `vercel.json` bagian `headers`. Kalau salah satu diubah, ubah keduanya, atau
+hanya pakai satu host.
+
+### SITE_URL
+
+`web/build.mjs` memilih alamat berurutan:
+
+1. `SITE_URL` eksplisit, kalau diset.
+2. `VERCEL_PROJECT_PRODUCTION_URL` (domain produksi, dipakai saat build production).
+3. `VERCEL_URL` (URL deploy, dipakai saat build preview).
+4. `http://localhost:4321` — pengembangan lokal, disertai peringatan.
+
+Artinya sitemap dan hreflang otomatis benar di Vercel. `SITE_URL` hanya perlu diset saat memakai
+domain sendiri, supaya alamat `*.vercel.app` tidak tertinggal di sitemap.
+
+### Verifikasi setelah deploy
 
 ```bash
-cd "D:\Anon Cyber Team\Project S\pratikara"
-git add .
-git commit -m "Fase 1: situs, dataset, adapter"
+curl -sI https://<nama>.vercel.app/ | findstr /i "content-security-policy strict-transport"
+curl -s -o nul -w "beranda %{http_code}\n" https://<nama>.vercel.app/
+curl -s -o nul -w "keluarga %{http_code}\n" https://<nama>.vercel.app/dekripsi/777/
+curl -s -o nul -w "en %{http_code}\n" https://<nama>.vercel.app/en/decryptors/
+curl -s -o nul -w "404 %{http_code}\n" https://<nama>.vercel.app/en/decryptors/777/
 ```
 
-Buat repositori kosong di GitHub, lalu:
+Empat yang pertama harus `200`. Yang terakhir harus `404` — halaman keluarga hanya punya satu
+alamat, dan `/en/decryptors/777/` memang tidak pernah dibuat.
 
-```bash
-git remote add origin https://github.com/<akun>/pratikara.git
-git push -u origin main
-```
+Lalu buka `/sitemap.xml` dan pastikan `<loc>` memuat domain `*.vercel.app`, bukan `localhost`.
 
-`.gitignore` sudah mengecualikan `node_modules/` dan `public/`. `public/` dibangun ulang saat
-deploy, jadi tidak perlu di-commit.
+## Bagian 1: Cloudflare Pages (alternatif)
 
-### 1.2 Cloudflare Pages
-
-Pilih Cloudflare Pages, bukan Vercel, karena bandwidth-nya tidak dihitung. Situs direktori
-seperti ini dibaca banyak orang dan isinya file statis. Selain itu ToS Vercel Hobby membatasi
-pemakaian non-komersial.
+Pilih Cloudflare Pages kalau ingin bandwidth tak dihitung. ToS Vercel Hobby membatasi pemakaian
+non-komersial.
 
 1. Buka `dash.cloudflare.com`, masuk **Workers & Pages**, pilih **Create**, lalu **Pages**.
 2. Hubungkan akun GitHub, pilih repositori `pratikara`.
@@ -50,40 +82,14 @@ pemakaian non-komersial.
 | Root directory | (kosong) |
 | Environment variables | `NODE_VERSION` = `22` |
 
-4. Simpan dan tunggu build pertama. Alamat menjadi `https://pratikara.pages.dev`
-   (atau nama lain yang tersedia).
+4. Simpan dan tunggu build pertama.
 
-### 1.3 Setelah deploy
-
-Periksa berurutan:
-
-1. `https://<nama>.pages.dev/` menampilkan halaman depan, bukan 404.
-2. `/dekripsi/` menampilkan tabel dengan hitungan "Menampilkan 50 dari 233 entri".
-3. Pencarian "akira" menyaring menjadi satu baris.
-4. Tombol ganti tema bekerja, dan pilihan bertahan setelah muat ulang.
-5. Footer memuat logo dan tulisan "Dikelola oleh Anon Cyber Team".
-6. `/en/decryptors/` tampil dalam bahasa Inggris.
-7. DevTools, tab Network, muat ulang. Tidak boleh ada permintaan ke domain pihak ketiga.
-8. Tab Console. Tidak boleh ada error.
-
-Header keamanan sudah ditulis `web/build.mjs` ke `public/_headers`. Cloudflare Pages membaca
-file itu otomatis. Memeriksa:
+Header keamanan dibaca dari `public/_headers` yang ditulis `web/build.mjs`. Memeriksa:
 
 ```bash
 curl -sI https://<nama>.pages.dev/ | findstr /i "content-security-policy strict-transport"
 ```
 
-### 1.4 Set alamat situs
-
-`web/build.mjs` memakai `SITE_URL` untuk sitemap, robots, dan hreflang. Tanpa itu, nilainya
-`http://localhost:4321` dan mesin pencari diberi alamat yang salah.
-
-Tambahkan environment variable `SITE_URL` = `https://<nama>.pages.dev` di Cloudflare Pages,
-lalu deploy ulang. Saat domain sendiri aktif, ubah nilainya dan deploy lagi.
-
-Karena URL memakai bentuk `/dekripsi/` dan `/en/decryptors/`, tidak ada aturan rewrite yang
-perlu dipasang di host mana pun. Directory index yang bekerja. Alasannya di
-`docs/ADR/006-url-tanpa-html.md`.
 
 
 ## Bagian 2: Setelah membeli domain

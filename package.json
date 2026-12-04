@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Repositori kunci dan alat dekripsi ransomware untuk korban di Indonesia",
   "engines": {
-    "node": ">=22"
+    "node": "22.x"
   },
   "scripts": {
     "dev": "node scripts/dev.mjs",

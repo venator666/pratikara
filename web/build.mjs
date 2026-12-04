@@ -6,9 +6,18 @@ const ROOT = process.cwd();
 const WEB = join(ROOT, 'web');
 const PUBLIC = join(ROOT, 'public');
 const SEED = join(ROOT, 'data', 'seed');
-const SITE = (process.env.SITE_URL ?? 'http://localhost:4321').replace(/\/$/, '');
+// Alamat situs untuk sitemap, robots, dan hreflang. Urutan: SITE_URL eksplisit menang,
+// lalu env sistem Vercel (production memakai domain tetap, preview memakai URL deploy),
+// lalu localhost untuk pengembangan.
+const VERCEL_HOST =
+  process.env.VERCEL_PROJECT_PRODUCTION_URL ?? process.env.VERCEL_URL ?? null;
 
-if (!process.env.SITE_URL) {
+const SITE = (
+  process.env.SITE_URL ??
+  (VERCEL_HOST ? `https://${VERCEL_HOST}` : 'http://localhost:4321')
+).replace(/\/$/, '');
+
+if (!process.env.SITE_URL && !VERCEL_HOST) {
   console.warn(
     '[site] SITE_URL tidak diset, sitemap dan hreflang memakai http://localhost:4321.\n' +
       '       Set SITE_URL=https://domain-kamu sebelum deploy ke produksi.',
